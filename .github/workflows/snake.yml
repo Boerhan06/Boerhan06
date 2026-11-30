@@ -1,4 +1,4 @@
-name: Generate Survey Corps Contribution Snake (Light Mode)
+name: Generate Survey Corps Contribution Snake
 
 on:
   schedule:
@@ -18,16 +18,17 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate Contribution Grid Snake (Light Mode)
+      - name: Generate Contribution Grid Snake (Light & Dark)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=15803d&color_dots=#efeae1,#bbf7d0,#4ade80,#15803d,#1e3a8a
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=facc15&color_dots=#161b22,#14532d,#15803d,#22c55e,#3b82f6
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Deploy Snake SVG to output branch
+      - name: Deploy Snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

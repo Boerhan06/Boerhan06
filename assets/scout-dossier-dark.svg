@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Scout Regiment Terminal Dossier flanked by Chibi Eren and Chibi Mikasa">
+  <defs>
+    <!-- Terminal Light Parchment Card -->
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1420"/>
+      <stop offset="100%" stop-color="#0E1A16"/>
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#166534" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22C55E" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#166534" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ground Contact Shadow -->
+    <radialGradient id="groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.52"/>
+      <stop offset="65%" stop-color="#000000" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Chibi Eren Gradients (Ref: Image 1) -->
+    <linearGradient id="erenHair" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5B4639"/>
+      <stop offset="100%" stop-color="#36271F"/>
+    </linearGradient>
+    <linearGradient id="erenSkin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCE0C6"/>
+      <stop offset="100%" stop-color="#F2C6A0"/>
+    </linearGradient>
+    <linearGradient id="erenCloak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3A5943"/>
+      <stop offset="100%" stop-color="#223828"/>
+    </linearGradient>
+    <linearGradient id="odmBlade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+
+    <!-- Chibi Mikasa Gradients (Ref: Image 2) -->
+    <linearGradient id="mikasaHair" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#45484F"/>
+      <stop offset="100%" stop-color="#1E2024"/>
+    </linearGradient>
+    <linearGradient id="mikasaSkin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0E5"/>
+      <stop offset="100%" stop-color="#F8D8C4"/>
+    </linearGradient>
+    <linearGradient id="mikasaScarf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B03A40"/>
+      <stop offset="100%" stop-color="#7B2227"/>
+    </linearGradient>
+    <linearGradient id="scoutJacket" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B9936C"/>
+      <stop offset="100%" stop-color="#8C6948"/>
+    </linearGradient>
+
+    <!-- Shadows -->
+    <filter id="cardDrop" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="chibiSoftShadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#000000" flood-opacity="0.40"/>
+    </filter>
+
+    <clipPath id="termClip">
+      <rect x="260" y="34" width="680" height="272" rx="16"/>
+    </clipPath>
+
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; }
+      .hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 700; }
+      .tag { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.6px; }
+
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes scan { 0% { transform: translateY(-50px); } 100% { transform: translateY(290px); } }
+      @keyframes erenBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @keyframes mikasaBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes shadowPulse { 0%, 100% { transform: scaleX(1); opacity: 0.9; } 50% { transform: scaleX(0.92); opacity: 0.7; } }
+
+      .cursor { animation: blink 1s step-end infinite; }
+      .scanline { animation: scan 6.2s linear infinite; }
+      .eren-anim { animation: erenBob 3.6s ease-in-out infinite; }
+      .mikasa-anim { animation: mikasaBob 4s ease-in-out 0.6s infinite; }
+      .sh-eren { transform-origin: 122px 306px; animation: shadowPulse 3.6s ease-in-out infinite; }
+      .sh-mikasa { transform-origin: 1076px 306px; animation: shadowPulse 4s ease-in-out 0.6s infinite; }
+    </style>
+  </defs>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT: CHIBI EREN YEAGER (Pure Vector SVG Code — Ref: Image 1)         -->
+  <!-- ===================================================================== -->
+  <ellipse class="sh-eren" cx="122" cy="306" rx="56" ry="12" fill="url(#groundShadow)"/>
+  <g transform="translate(122, 178)">
+  <g class="eren-anim" filter="url(#chibiSoftShadow)">
+    <!-- Back Left Blade (Lower Right) -->
+    <g transform="translate(36, 72) rotate(48)">
+      <polygon points="0,-5 64,-7 74,0 64,6 0,5" fill="url(#odmBlade)" stroke="#1E1B18" stroke-width="2.2" stroke-linejoin="round"/>
+      <line x1="18" y1="-5" x2="14" y2="5" stroke="#475569" stroke-width="1.4"/>
+      <line x1="36" y1="-6" x2="32" y2="5" stroke="#475569" stroke-width="1.4"/>
+      <line x1="54" y1="-6" x2="50" y2="5" stroke="#475569" stroke-width="1.4"/>
+      <rect x="-12" y="-4" width="14" height="8" rx="2" fill="#64748B" stroke="#1E1B18" stroke-width="2"/>
+    </g>
+
+    <!-- Survey Corps Green Cloak Back & Shoulders -->
+    <path d="M-24 22 C-52 26 -74 52 -68 72 C-58 80 -38 70 -26 60 L26 60 C38 70 58 76 62 56 C64 36 42 26 24 22 Z" fill="url(#erenCloak)" stroke="#1E1B18" stroke-width="2.6" stroke-linejoin="round"/>
+
+    <!-- ODM Hip Scabbards (Left & Right) -->
+    <rect x="-42" y="68" width="16" height="34" rx="3" fill="#9E9A8E" stroke="#1E1B18" stroke-width="2.2"/>
+    <line x1="-37" y1="74" x2="-37" y2="96" stroke="#475569" stroke-width="1.4"/>
+    <line x1="-31" y1="74" x2="-31" y2="96" stroke="#475569" stroke-width="1.4"/>
+    <rect x="26" y="68" width="16" height="34" rx="3" fill="#9E9A8E" stroke="#1E1B18" stroke-width="2.2"/>
+    <line x1="31" y1="74" x2="31" y2="96" stroke="#475569" stroke-width="1.4"/>
+    <line x1="37" y1="74" x2="37" y2="96" stroke="#475569" stroke-width="1.4"/>
+
+    <!-- Torso, Tan Jacket, Shirt, Belt & Legs -->
+    <rect x="-24" y="34" width="48" height="38" rx="6" fill="url(#scoutJacket)" stroke="#1E1B18" stroke-width="2.4"/>
+    <rect x="-12" y="34" width="24" height="36" fill="#EDE6D3" stroke="#1E1B18" stroke-width="1.8"/>
+    <rect x="-25" y="64" width="50" height="9" rx="2" fill="#4A3528" stroke="#1E1B18" stroke-width="2"/>
+    <rect x="-6" y="64" width="12" height="9" rx="1.5" fill="#CBD5E1" stroke="#1E1B18" stroke-width="1.8"/>
+    <!-- Waist Cloth & White Pants -->
+    <path d="M-24 73 L24 73 L28 112 L8 112 L2 88 L-2 88 L-8 112 L-28 112 Z" fill="#F1F5F9" stroke="#1E1B18" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M-24 73 L24 73 L22 86 L-22 86 Z" fill="#52382B" stroke="#1E1B18" stroke-width="2"/>
+    <!-- Boots -->
+    <path d="M-28 106 L-8 106 L-10 124 L-30 124 Z" fill="#3B241A" stroke="#1E1B18" stroke-width="2.2"/>
+    <path d="M8 106 L28 106 L30 124 L10 124 Z" fill="#3B241A" stroke="#1E1B18" stroke-width="2.2"/>
+
+    <!-- ODM Cable Loop -->
+    <path d="M-22 58 C-56 64 -68 92 -48 96 C-38 98 -32 90 -30 82" fill="none" stroke="#1E1B18" stroke-width="1.8"/>
+
+    <!-- Front Raised ODM Blade (Held Across Chest) -->
+    <g transform="translate(-8, 46) rotate(-28)">
+      <polygon points="0,-6 106,-9 120,-1 106,6 0,6" fill="url(#odmBlade)" stroke="#1E1B18" stroke-width="2.4" stroke-linejoin="round"/>
+      <line x1="24" y1="-6" x2="18" y2="6" stroke="#475569" stroke-width="1.6"/>
+      <line x1="52" y1="-7" x2="46" y2="6" stroke="#475569" stroke-width="1.6"/>
+      <line x1="80" y1="-8" x2="74" y2="6" stroke="#475569" stroke-width="1.6"/>
+      <rect x="-18" y="-4.5" width="20" height="9" rx="3" fill="#64748B" stroke="#1E1B18" stroke-width="2.2"/>
+      <!-- Hand gripping hilt -->
+      <circle cx="-4" cy="1" r="8.5" fill="url(#erenSkin)" stroke="#1E1B18" stroke-width="2.2"/>
+    </g>
+
+    <!-- Head & Ears -->
+    <ellipse cx="-55" cy="-16" rx="9" ry="13" fill="url(#erenSkin)" stroke="#1E1B18" stroke-width="2.4"/>
+    <ellipse cx="55" cy="-16" rx="9" ry="13" fill="url(#erenSkin)" stroke="#1E1B18" stroke-width="2.4"/>
+    <path d="M-56 -32 C-56 -88 56 -88 56 -32 C56 14 28 30 0 30 C-28 30 -56 14 -56 -32 Z" fill="url(#erenSkin)" stroke="#1E1B18" stroke-width="2.8"/>
+
+    <!-- Expressive Teal-Green Eyes -->
+    <g>
+      <!-- Left Eye -->
+      <path d="M-44 -34 Q-28 -42 -12 -34 L-14 -16 Q-28 -12 -42 -18 Z" fill="#FFFFFF" stroke="#1E1B18" stroke-width="2.2"/>
+      <path d="M-46 -34 Q-28 -44 -10 -34" fill="none" stroke="#1E1B18" stroke-width="4.2" stroke-linecap="round"/>
+      <circle cx="-26" cy="-24" r="11" fill="#4C867C" stroke="#1E1B18" stroke-width="1.8"/>
+      <circle cx="-26" cy="-24" r="5.5" fill="#1E3A36"/>
+      <circle cx="-30" cy="-28" r="3" fill="#FFFFFF"/>
+      <circle cx="-21" cy="-20" r="1.6" fill="#FFFFFF"/>
+      <!-- Right Eye -->
+      <path d="M12 -34 Q28 -42 44 -34 L42 -18 Q28 -12 14 -16 Z" fill="#FFFFFF" stroke="#1E1B18" stroke-width="2.2"/>
+      <path d="M10 -34 Q28 -44 46 -34" fill="none" stroke="#1E1B18" stroke-width="4.2" stroke-linecap="round"/>
+      <circle cx="26" cy="-24" r="11" fill="#4C867C" stroke="#1E1B18" stroke-width="1.8"/>
+      <circle cx="26" cy="-24" r="5.5" fill="#1E3A36"/>
+      <circle cx="22" cy="-28" r="3" fill="#FFFFFF"/>
+      <circle cx="31" cy="-20" r="1.6" fill="#FFFFFF"/>
+      <!-- Determined Eyebrows -->
+      <path d="M-44 -48 L-12 -40" stroke="#36271F" stroke-width="4" stroke-linecap="round"/>
+      <path d="M44 -48 L12 -40" stroke="#36271F" stroke-width="4" stroke-linecap="round"/>
+      <!-- Nose & Determined Mouth -->
+      <line x1="0" y1="-10" x2="0" y2="-7" stroke="#8C5A3C" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M-6 8 Q0 4 6 8" fill="none" stroke="#1E1B18" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+
+    <!-- Spiky Brown Hair & Bangs -->
+    <path d="M-60 -20 C-74 -58 -62 -106 -16 -120 C-6 -126 12 -124 24 -116 C64 -106 76 -62 62 -18 C58 -36 52 -52 44 -64 L36 -38 L24 -76 L6 -44 L-4 -80 L-22 -42 L-34 -74 L-44 -36 C-52 -46 -56 -32 -60 -20 Z" fill="url(#erenHair)" stroke="#1E1B18" stroke-width="2.8" stroke-linejoin="round"/>
+    <!-- Subtle Hair Highlights -->
+    <path d="M-46 -86 L-38 -78 L-34 -88" fill="none" stroke="#8C6D5A" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M24 -94 L28 -84 M33 -92 L37 -83" stroke="#8C6D5A" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  </g>
+  <text x="122" y="330" fill="#86EFAC" text-anchor="middle" class="tag">EREN YEAGER</text>
+
+  <!-- ===================================================================== -->
+  <!-- CENTER: SCOUT REGIMENT EXPEDITION DOSSIER CARD (Light Mode + Shadow)  -->
+  <!-- ===================================================================== -->
+  <rect x="260" y="34" width="680" height="272" rx="16" fill="url(#termBg)" filter="url(#cardDrop)"/>
+  <g clip-path="url(#termClip)">
+    <rect class="scanline" x="260" y="34" width="680" height="52" fill="url(#scanLine)"/>
+    <!-- Window Bar -->
+    <rect x="260" y="34" width="680" height="36" fill="#131C2B"/>
+    <circle cx="282" cy="52" r="5" fill="#DC2626"/>
+    <circle cx="300" cy="52" r="5" fill="#D97706"/>
+    <circle cx="318" cy="52" r="5" fill="#16A34A"/>
+    <text x="600" y="56" fill="#94A3B8" text-anchor="middle" class="hdr">scout-regiment@boerhan06: ~/expedition-dossier</text>
+    <circle cx="882" cy="52" r="4" fill="#16A34A"/>
+    <text x="893" y="56" fill="#86EFAC" class="hdr">LIVE</text>
+
+    <!-- Terminal Content -->
+    <g transform="translate(282, 98)" class="mono">
+      <text x="0" y="0"><tspan fill="#22C55E" font-weight="700">boerhan06@scout</tspan><tspan fill="#64748B">:</tspan><tspan fill="#60A5FA">~</tspan><tspan fill="#94A3B8">$ </tspan><tspan fill="#F8FAFC">cat dossier.yml</tspan></text>
+
+      <text x="0" y="30"><tspan fill="#FACC15" font-weight="700">name:</tspan><tspan fill="#E2E8F0">      "Burhan Abdur Rahman"</tspan></text>
+      <text x="0" y="54"><tspan fill="#FACC15" font-weight="700">division:</tspan><tspan fill="#E2E8F0">  "Mechatronics &amp; AI — UPI Purwakarta"</tspan></text>
+      <text x="0" y="78"><tspan fill="#FACC15" font-weight="700">arsenal:</tspan><tspan fill="#93C5FD">   ["Full-Stack Web", "AI / CV", "ESP32 IoT", "Rust/Flutter"]</tspan></text>
+      <text x="0" y="102"><tspan fill="#FACC15" font-weight="700">award:</tspan><tspan fill="#86EFAC" font-weight="700">     "Sampahin.co — 🏆 Best Project"</tspan></text>
+      <text x="0" y="126"><tspan fill="#FACC15" font-weight="700">motto:</tspan><tspan fill="#FDE68A">     "Shinzou wo Sasageyo — Ship with craft."</tspan></text>
+
+      <text x="0" y="160"><tspan fill="#22C55E" font-weight="700">boerhan06@scout</tspan><tspan fill="#64748B">:</tspan><tspan fill="#60A5FA">~</tspan><tspan fill="#94A3B8">$ </tspan><tspan fill="#CBD5E1">./deploy_expedition.sh --open-to-collab</tspan></text>
+      <rect class="cursor" x="488" y="148" width="8.5" height="15" fill="#FACC15"/>
+    </g>
+    <rect x="260.5" y="34.5" width="679" height="271" rx="16" fill="none" stroke="#1E293B" stroke-width="1.6"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT: CHIBI MIKASA ACKERMAN (Pure Vector SVG Code — Ref: Image 2)    -->
+  <!-- ===================================================================== -->
+  <ellipse class="sh-mikasa" cx="1076" cy="306" rx="48" ry="11" fill="url(#groundShadow)"/>
+  <g transform="translate(1076, 182)">
+  <g class="mikasa-anim" filter="url(#chibiSoftShadow)">
+    <!-- Back Bob Hair Silhouette -->
+    <path d="M-54 -44 C-68 -10 -66 28 -44 46 C-34 32 -26 24 0 24 C26 24 34 32 44 46 C66 28 68 -10 54 -44 Z" fill="#23252A" stroke="#1E1B18" stroke-width="2.4"/>
+
+    <!-- Body, Tan Survey Corps Jacket & Skirt -->
+    <path d="M-24 34 L24 34 L34 74 L22 76 L18 52 L18 70 L-18 70 L-18 52 L-22 76 L-34 74 Z" fill="url(#scoutJacket)" stroke="#1E1B18" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Inner White Shirt -->
+    <rect x="-12" y="36" width="24" height="34" fill="#F8FAFC" stroke="#1E1B18" stroke-width="1.6"/>
+    <!-- Tiny Hands -->
+    <circle cx="-28" cy="76" r="5" fill="url(#mikasaSkin)" stroke="#1E1B18" stroke-width="1.8"/>
+    <circle cx="28" cy="76" r="5" fill="url(#mikasaSkin)" stroke="#1E1B18" stroke-width="1.8"/>
+    <!-- Belt & Harness -->
+    <rect x="-20" y="66" width="40" height="7" rx="2" fill="#4A3528" stroke="#1E1B18" stroke-width="1.8"/>
+    <rect x="-4" y="66" width="8" height="7" fill="#CBD5E1" stroke="#1E1B18" stroke-width="1.5"/>
+    <!-- Skirt & White Pants -->
+    <path d="M-20 73 L20 73 L22 86 L-22 86 Z" fill="#4F372B" stroke="#1E1B18" stroke-width="1.8"/>
+    <path d="M-16 86 L-4 86 L-6 102 L-16 102 Z M4 86 L16 86 L16 102 L6 102 Z" fill="#F8FAFC" stroke="#1E1B18" stroke-width="1.8"/>
+    <!-- Dark Brown Boots -->
+    <path d="M-18 98 L-5 98 L-7 120 L-17 120 Z" fill="#463026" stroke="#1E1B18" stroke-width="2"/>
+    <path d="M5 98 L18 98 L17 120 L7 120 Z" fill="#463026" stroke="#1E1B18" stroke-width="2"/>
+
+    <!-- Iconic Red Scarf -->
+    <path d="M-24 22 C-12 28 12 28 24 22 L28 38 C14 48 -14 48 -28 38 Z" fill="url(#mikasaScarf)" stroke="#1E1B18" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M-18 32 Q0 38 18 32" fill="none" stroke="#681B20" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Head & Ears -->
+    <ellipse cx="-48" cy="-12" rx="7" ry="10" fill="url(#mikasaSkin)" stroke="#1E1B18" stroke-width="2.2"/>
+    <ellipse cx="48" cy="-12" rx="7" ry="10" fill="url(#mikasaSkin)" stroke="#1E1B18" stroke-width="2.2"/>
+    <path d="M-48 -32 C-48 -84 48 -84 48 -32 C48 12 24 28 0 28 C-24 28 -48 12 -48 -32 Z" fill="url(#mikasaSkin)" stroke="#1E1B18" stroke-width="2.4"/>
+
+    <!-- Soft Cheek Blush -->
+    <ellipse cx="-32" cy="-2" rx="9" ry="5" fill="#F4A5A0" opacity="0.48"/>
+    <ellipse cx="32" cy="-2" rx="9" ry="5" fill="#F4A5A0" opacity="0.48"/>
+
+    <!-- Calm Dark-Grey Anime Eyes -->
+    <g>
+      <!-- Left Eye -->
+      <ellipse cx="-22" cy="-18" rx="11.5" ry="12.5" fill="#FFFFFF" stroke="#1E1B18" stroke-width="2"/>
+      <ellipse cx="-22" cy="-17" rx="8.5" ry="10" fill="#4B4E54"/>
+      <circle cx="-22" cy="-17" r="4.8" fill="#1F2126"/>
+      <circle cx="-26" cy="-22" r="3" fill="#FFFFFF"/>
+      <circle cx="-18" cy="-13" r="1.5" fill="#FFFFFF"/>
+      <path d="M-35 -26 Q-22 -34 -9 -26" fill="none" stroke="#1E1B18" stroke-width="3.6" stroke-linecap="round"/>
+
+      <!-- Right Eye -->
+      <ellipse cx="22" cy="-18" rx="11.5" ry="12.5" fill="#FFFFFF" stroke="#1E1B18" stroke-width="2"/>
+      <ellipse cx="22" cy="-17" rx="8.5" ry="10" fill="#4B4E54"/>
+      <circle cx="22" cy="-17" r="4.8" fill="#1F2126"/>
+      <circle cx="18" cy="-22" r="3" fill="#FFFFFF"/>
+      <circle cx="26" cy="-13" r="1.5" fill="#FFFFFF"/>
+      <path d="M9 -26 Q22 -34 35 -26" fill="none" stroke="#1E1B18" stroke-width="3.6" stroke-linecap="round"/>
+
+      <!-- Tiny Gentle Mouth -->
+      <path d="M-3 10 Q0 7.5 3 10" fill="none" stroke="#4A3528" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Sleek Dark Bob Hair & Bangs -->
+    <path d="M-58 -12 C-66 -66 -46 -110 0 -112 C46 -110 66 -66 58 -12 C56 10 50 28 38 40 C44 16 44 -14 40 -36 L26 -24 L18 -56 L4 -20 L-6 -58 L-18 -24 L-32 -52 L-40 -34 C-44 -14 -44 16 -38 40 C-50 28 -56 10 -58 -12 Z" fill="url(#mikasaHair)" stroke="#1E1B18" stroke-width="2.6" stroke-linejoin="round"/>
+    <!-- Glossy Hair Halo Highlight -->
+    <path d="M-32 -76 Q0 -88 32 -76" fill="none" stroke="#717682" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  </g>
+  <text x="1076" y="330" fill="#FCA5A5" text-anchor="middle" class="tag">MIKASA ACKERMAN</text>
+</svg>

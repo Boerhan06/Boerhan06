@@ -1,24 +1,38 @@
 <div align="center">
 
 <!-- ======================================================================= -->
-<!-- ⚔️ ATTACK ON TITAN LIGHT MODE ANIMATED HERO BANNER                      -->
+<!-- ⚔️ ADAPTIVE ATTACK ON TITAN ANIMATED HERO BANNER (LIGHT DEFAULT + DARK) -->
 <!--    (Pure Vector SVG: Wings of Freedom + AoT Emblem + Basement Key)      -->
 <!-- ======================================================================= -->
-<img alt="Burhan Abdur Rahman — Full-Stack Developer & AI/IoT Engineer" src="./assets/hero-light.svg" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Burhan Abdur Rahman — Full-Stack Developer & AI/IoT Engineer" src="./assets/hero-light.svg" width="100%" />
+</picture>
 
 <br />
 
 <!-- ======================================================================= -->
-<!-- ⚡ ANIMATED TYPING SUBTITLE (LIGHT MODE)                                -->
+<!-- ⚡ ADAPTIVE ANIMATED TYPING SUBTITLE                                    -->
 <!-- ======================================================================= -->
-<img
-  alt="Animated Typing Tagline"
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=1000&color=1E3A8A&center=true&vCenter=true&multiline=false&repeat=true&width=840&height=42&lines=Shinzou+wo+Sasageyo!+%E2%80%94+Dedicate+Your+Code;Full-Stack+Developer+%E2%80%A2+AI+%26+IoT+Engineer;Mechatronics+%26+AI+Student+%40+Universitas+Pendidikan+Indonesia;Shipping+Web+Apps%2C+Rust%2FFlutter+Tools%2C+AI+Models+%26+ESP32+Systems"
-/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=1000&color=FACC15&center=true&vCenter=true&multiline=false&repeat=true&width=840&height=42&lines=Shinzou+wo+Sasageyo!+%E2%80%94+Dedicate+Your+Code;Full-Stack+Developer+%E2%80%A2+AI+%26+IoT+Engineer;Mechatronics+%26+AI+Student+%40+Universitas+Pendidikan+Indonesia;Shipping+Web+Apps%2C+Rust%2FFlutter+Tools%2C+AI+Models+%26+ESP32+Systems"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=1000&color=1E3A8A&center=true&vCenter=true&multiline=false&repeat=true&width=840&height=42&lines=Shinzou+wo+Sasageyo!+%E2%80%94+Dedicate+Your+Code;Full-Stack+Developer+%E2%80%A2+AI+%26+IoT+Engineer;Mechatronics+%26+AI+Student+%40+Universitas+Pendidikan+Indonesia;Shipping+Web+Apps%2C+Rust%2FFlutter+Tools%2C+AI+Models+%26+ESP32+Systems"
+  />
+  <img
+    alt="Animated Typing Tagline"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=1000&color=1E3A8A&center=true&vCenter=true&multiline=false&repeat=true&width=840&height=42&lines=Shinzou+wo+Sasageyo!+%E2%80%94+Dedicate+Your+Code;Full-Stack+Developer+%E2%80%A2+AI+%26+IoT+Engineer;Mechatronics+%26+AI+Student+%40+Universitas+Pendidikan+Indonesia;Shipping+Web+Apps%2C+Rust%2FFlutter+Tools%2C+AI+Models+%26+ESP32+Systems"
+  />
+</picture>
 
 <br />
 
-<!-- Quick Status Badges (Light Scout Palette) -->
+<!-- Quick Status Badges -->
 [![UPI MKB](https://img.shields.io/badge/UPI-Mechatronics_%26_AI-166534?style=for-the-badge&logo=academia&logoColor=white)](https://github.com/Boerhan06)
 [![Best Project](https://img.shields.io/badge/Sampahin.co-%F0%9F%8F%86_Best_Project-B45309?style=for-the-badge)](https://github.com/Boerhan06/Sampahin.co)
 [![Location](https://img.shields.io/badge/Purwakarta-Indonesia-1E3A8A?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/Boerhan06)
@@ -32,7 +46,11 @@
 <!-- 🧭 CHIBI EREN + SCOUT REGIMENT DOSSIER + CHIBI MIKASA (PURE SVG CODE)   -->
 <!-- ======================================================================= -->
 <div align="center">
-  <img alt="Chibi Eren Yeager, Scout Regiment Terminal Dossier, and Chibi Mikasa Ackerman" src="./assets/scout-dossier-light.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/scout-dossier-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/scout-dossier-light.svg" />
+    <img alt="Chibi Eren Yeager, Scout Regiment Terminal Dossier, and Chibi Mikasa Ackerman" src="./assets/scout-dossier-light.svg" width="100%" />
+  </picture>
 </div>
 
 <br />
@@ -41,7 +59,11 @@
 <!-- 🗝️ BASEMENT KEY ANIMATED DIVIDER (PURE SVG CODE)                        -->
 <!-- ======================================================================= -->
 <div align="center">
-  <img alt="Eren's Basement Key Ornamental Divider" src="./assets/divider-key.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-key-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-key.svg" />
+    <img alt="Eren's Basement Key Ornamental Divider" src="./assets/divider-key.svg" width="100%" />
+  </picture>
 </div>
 
 <br />
@@ -50,7 +72,11 @@
 <!-- 👀 PEEKING CHIBI TRIO (EREN, MIKASA, ARMIN) — EXPEDITION LOG BANNER     -->
 <!-- ======================================================================= -->
 <div align="center">
-  <img alt="Peeking Chibi Eren, Mikasa, and Armin — Expedition Log & Portfolio" src="./assets/chibi-peeking.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chibi-peeking-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/chibi-peeking.svg" />
+    <img alt="Peeking Chibi Eren, Mikasa, and Armin — Expedition Log & Portfolio" src="./assets/chibi-peeking.svg" width="100%" />
+  </picture>
 </div>
 
 <br />
@@ -91,66 +117,126 @@ I love crafting clean, brand-forward websites for local coffee shops, creative s
 <!-- 🛡️ FOUR MILITARY REGIMENTS CRESTS — ENGINEERING DIVISIONS (PURE SVG)    -->
 <!-- ======================================================================= -->
 <div align="center">
-  <img alt="Survey Corps Divider" src="./assets/divider-light.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="Survey Corps Divider" src="./assets/divider-light.svg" width="100%" />
+  </picture>
 </div>
 
 ## 🛡️ Four Regiments — Engineering Divisions & Tech Arsenal
 
 <div align="center">
-  <img alt="Four Attack on Titan Regiment Emblems representing Burhan's Engineering Divisions" src="./assets/regiments-crests.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/regiments-crests-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/regiments-crests.svg" />
+    <img alt="Four Attack on Titan Regiment Emblems representing Burhan's Engineering Divisions" src="./assets/regiments-crests.svg" width="100%" />
+  </picture>
 
   <br /><br />
 
   **Languages & Core**
 
-  <img alt="Programming Languages" src="https://skillicons.dev/icons?i=ts,js,py,rust,dart,cpp,java,php,html,css&theme=light" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,rust,dart,cpp,java,php,html,css&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,rust,dart,cpp,java,php,html,css&theme=light" />
+    <img alt="Programming Languages" src="https://skillicons.dev/icons?i=ts,js,py,rust,dart,cpp,java,php,html,css&theme=light" />
+  </picture>
 
   <br /><br />
 
   **Frameworks, AI / IoT & Dev Tools**
 
-  <img alt="Frameworks and Tools" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,fastapi,nodejs,arduino,opencv,pytorch,git,github,vscode,linux&theme=light" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,fastapi,nodejs,arduino,opencv,pytorch,git,github,vscode,linux&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,fastapi,nodejs,arduino,opencv,pytorch,git,github,vscode,linux&theme=light" />
+    <img alt="Frameworks and Tools" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,fastapi,nodejs,arduino,opencv,pytorch,git,github,vscode,linux&theme=light" />
+  </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <img alt="Eren's Basement Key Ornamental Divider" src="./assets/divider-key.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-key-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-key.svg" />
+    <img alt="Eren's Basement Key Ornamental Divider" src="./assets/divider-key.svg" width="100%" />
+  </picture>
 </div>
 
 ## 📊 Survey Corps Telemetry — GitHub Analytics
 
 <div align="center">
 
-<!-- GitHub Stats & Top Languages (Light Parchment Theme) -->
-<img
-  height="172"
-  alt="Boerhan06 GitHub Stats"
-  src="https://github-readme-stats.vercel.app/api?username=Boerhan06&show_icons=true&border_radius=14&border_color=E2D9C8&bg_color=FAF6EE&title_color=1E3A8A&icon_color=166534&text_color=1E293B&ring_color=B45309"
-/>
+<!-- GitHub Stats & Top Languages (Adaptive Light & Dark, Light Fallback) -->
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api?username=Boerhan06&show_icons=true&border_radius=14&border_color=1E293B&bg_color=0B111C&title_color=FACC15&icon_color=22C55E&text_color=E2E8F0&ring_color=3B82F6"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-stats.vercel.app/api?username=Boerhan06&show_icons=true&border_radius=14&border_color=E2D9C8&bg_color=FAF6EE&title_color=1E3A8A&icon_color=166534&text_color=1E293B&ring_color=B45309"
+  />
+  <img
+    height="172"
+    alt="Boerhan06 GitHub Stats"
+    src="https://github-readme-stats.vercel.app/api?username=Boerhan06&show_icons=true&border_radius=14&border_color=E2D9C8&bg_color=FAF6EE&title_color=1E3A8A&icon_color=166534&text_color=1E293B&ring_color=B45309"
+  />
+</picture>
 &nbsp;
-<img
-  height="172"
-  alt="Boerhan06 Top Languages"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Boerhan06&layout=compact&langs_count=8&border_radius=14&border_color=E2D9C8&bg_color=FAF6EE&title_color=1E3A8A&text_color=1E293B"
-/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Boerhan06&layout=compact&langs_count=8&border_radius=14&border_color=1E293B&bg_color=0B111C&title_color=FACC15&text_color=E2E8F0"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Boerhan06&layout=compact&langs_count=8&border_radius=14&border_color=E2D9C8&bg_color=FAF6EE&title_color=1E3A8A&text_color=1E293B"
+  />
+  <img
+    height="172"
+    alt="Boerhan06 Top Languages"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Boerhan06&layout=compact&langs_count=8&border_radius=14&border_color=E2D9C8&bg_color=FAF6EE&title_color=1E3A8A&text_color=1E293B"
+  />
+</picture>
 
 <br /><br />
 
-<!-- GitHub Streak Stats (Light Parchment Theme) -->
-<img
-  alt="Boerhan06 GitHub Streak"
-  src="https://streak-stats.demolab.com?user=Boerhan06&border_radius=14&stroke=E2D9C8&background=FAF6EE&ring=B45309&fire=166534&currStreakLabel=1E3A8A&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B"
-/>
+<!-- GitHub Streak Stats (Adaptive Light & Dark, Light Fallback) -->
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://streak-stats.demolab.com?user=Boerhan06&border_radius=14&stroke=1E293B&background=0B111C&ring=FACC15&fire=22C55E&currStreakLabel=93C5FD&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://streak-stats.demolab.com?user=Boerhan06&border_radius=14&stroke=E2D9C8&background=FAF6EE&ring=B45309&fire=166534&currStreakLabel=1E3A8A&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B"
+  />
+  <img
+    alt="Boerhan06 GitHub Streak"
+    src="https://streak-stats.demolab.com?user=Boerhan06&border_radius=14&stroke=E2D9C8&background=FAF6EE&ring=B45309&fire=166534&currStreakLabel=1E3A8A&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B"
+  />
+</picture>
 
 <br /><br />
 
-<!-- Contribution Activity & Profile Summary Card (Light Mode) -->
-<img
-  alt="Boerhan06 Profile Details & Contribution Graph"
-  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Boerhan06&theme=default"
-  width="92%"
-/>
+<!-- Contribution Activity & Profile Summary Card (Adaptive Light & Dark) -->
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Boerhan06&theme=github_dark"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Boerhan06&theme=default"
+  />
+  <img
+    alt="Boerhan06 Profile Details & Contribution Graph"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Boerhan06&theme=default"
+    width="92%"
+  />
+</picture>
 
 </div>
 
@@ -160,13 +246,21 @@ I love crafting clean, brand-forward websites for local coffee shops, creative s
 
 <div align="center">
   <!-- Automatically updated every 12 hours by .github/workflows/snake.yml -->
-  <img alt="GitHub Contribution Grid Snake Animation (Light Mode)" src="https://raw.githubusercontent.com/Boerhan06/Boerhan06/output/github-contribution-grid-snake.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Boerhan06/Boerhan06/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Boerhan06/Boerhan06/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/Boerhan06/Boerhan06/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <img alt="Survey Corps Divider" src="./assets/divider-light.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="Survey Corps Divider" src="./assets/divider-light.svg" width="100%" />
+  </picture>
 </div>
 
 ## 📡 Signal Flare — Connect & Collaborate
@@ -185,8 +279,12 @@ I love crafting clean, brand-forward websites for local coffee shops, creative s
 <br />
 
 <!-- ======================================================================= -->
-<!-- 🦅 SHINGEKI NO KYOJIN ANIMATED LIGHT FOOTER (PURE SVG CODE)             -->
+<!-- 🦅 SHINGEKI NO KYOJIN ANIMATED FOOTER (ADAPTIVE LIGHT & DARK)           -->
 <!-- ======================================================================= -->
 <div align="center">
-  <img alt="Shingeki no Kyojin — Attack on Titan Animated Footer" src="./assets/footer-light.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Shingeki no Kyojin — Attack on Titan Animated Footer" src="./assets/footer-light.svg" width="100%" />
+  </picture>
 </div>
