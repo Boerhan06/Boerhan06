@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 265" width="920" height="265" role="img" aria-label="Burhan Scout Regiment Terminal Dossier (Light)">
+  <defs>
+    <linearGradient id="termBgL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCF9F4"/>
+      <stop offset="100%" stop-color="#F2EFE9"/>
+    </linearGradient>
+    <linearGradient id="scanL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#166534" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#166534" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#166534" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="termClipL">
+      <rect x="0" y="0" width="920" height="265" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 14px; }
+      .hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 600; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes scanMove { 0% { transform: translateY(-60px); } 100% { transform: translateY(280px); } }
+      @keyframes dotPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+      .cursor { animation: blink 1s step-end infinite; }
+      .scanline { animation: scanMove 6s linear infinite; }
+      .live { animation: dotPulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#termClipL)">
+    <rect width="920" height="265" fill="url(#termBgL)"/>
+    <rect class="scanline" x="0" y="0" width="920" height="54" fill="url(#scanL)"/>
+
+    <!-- Window Bar -->
+    <rect width="920" height="38" fill="#E8E1D5"/>
+    <circle cx="22" cy="19" r="5.5" fill="#DC2626"/>
+    <circle cx="42" cy="19" r="5.5" fill="#D97706"/>
+    <circle cx="62" cy="19" r="5.5" fill="#16A34A"/>
+    <text x="460" y="23" fill="#475569" text-anchor="middle" class="hdr">scout-regiment@boerhan06: ~/expedition-dossier</text>
+    <circle class="live" cx="850" cy="19" r="4" fill="#16A34A"/>
+    <text x="862" y="23" fill="#166534" class="hdr">ACTIVE</text>
+
+    <!-- Terminal Lines -->
+    <g transform="translate(26, 68)" class="mono">
+      <text x="0" y="0"><tspan fill="#166534" font-weight="700">boerhan06@survey-corps</tspan><tspan fill="#64748B">:</tspan><tspan fill="#1D4ED8">~</tspan><tspan fill="#475569">$ </tspan><tspan fill="#0F172A">cat scout_profile.yml</tspan></text>
+
+      <text x="0" y="30"><tspan fill="#B45309" font-weight="700">name:</tspan><tspan fill="#1E293B">        "Burhan Abdur Rahman"</tspan></text>
+      <text x="0" y="54"><tspan fill="#B45309" font-weight="700">division:</tspan><tspan fill="#1E293B">    "Mechatronics &amp; Artificial Intelligence — Universitas Pendidikan Indonesia (UPI)"</tspan></text>
+      <text x="0" y="78"><tspan fill="#B45309" font-weight="700">base:</tspan><tspan fill="#1E293B">        "Purwakarta, West Java, Indonesia"</tspan></text>
+      <text x="0" y="102"><tspan fill="#B45309" font-weight="700">focus:</tspan><tspan fill="#1E3A8A">       ["Full-Stack Web", "AI &amp; Computer Vision", "ESP32 / IoT", "Rust &amp; Flutter Desktop"]</tspan></text>
+      <text x="0" y="126"><tspan fill="#B45309" font-weight="700">highlight:</tspan><tspan fill="#166534" font-weight="600">   "Sampahin.co — Best Project Award Winner"</tspan></text>
+      <text x="0" y="150"><tspan fill="#B45309" font-weight="700">creed:</tspan><tspan fill="#9A3412">       "Shinzou wo Sasageyo — Build relentlessly, ship with craft."</tspan></text>
+
+      <text x="0" y="180"><tspan fill="#166534" font-weight="700">boerhan06@survey-corps</tspan><tspan fill="#64748B">:</tspan><tspan fill="#1D4ED8">~</tspan><tspan fill="#475569">$ </tspan><tspan fill="#334155">./launch_expedition.sh --open-to-collab</tspan></text>
+      <rect class="cursor" x="556" y="167" width="9" height="16" fill="#B45309"/>
+    </g>
+
+    <rect x="1" y="1" width="918" height="263" rx="14" fill="none" stroke="#D6CEC0" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Burhan Abdur Rahman - Survey Corps Inspired Animated Hero Banner (Dark)">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B12"/>
+      <stop offset="45%" stop-color="#0E1726"/>
+      <stop offset="100%" stop-color="#0A1914"/>
+    </linearGradient>
+    <linearGradient id="wingBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="wingWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="titanGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="scoutGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#15803D"/>
+      <stop offset="50%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#14532D"/>
+    </linearGradient>
+    <radialGradient id="auraGlow" cx="22%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070B12" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glowGold" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowBlue" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="340" rx="18"/>
+    </clipPath>
+    <style>
+      .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: 1.5px; }
+      .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 500; letter-spacing: 0.8px; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+      @keyframes lightningFlash {
+        0%, 62%, 68%, 100% { opacity: 0.08; stroke-dashoffset: 420; }
+        64% { opacity: 1; stroke-dashoffset: 0; }
+        66% { opacity: 0.35; stroke-dashoffset: 0; }
+        67% { opacity: 0.95; stroke-dashoffset: 0; }
+      }
+      @keyframes lightningFlashAlt {
+        0%, 28%, 34%, 100% { opacity: 0.06; stroke-dashoffset: 380; }
+        30% { opacity: 0.95; stroke-dashoffset: 0; }
+        32% { opacity: 0.25; stroke-dashoffset: 0; }
+        33% { opacity: 0.85; stroke-dashoffset: 0; }
+      }
+      @keyframes wingFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes emberRise {
+        0% { transform: translateY(0px) translateX(0px); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.5; }
+        100% { transform: translateY(-140px) translateX(26px); opacity: 0; }
+      }
+      @keyframes odmSweep {
+        0% { stroke-dashoffset: 1400; opacity: 0.15; }
+        50% { stroke-dashoffset: 0; opacity: 0.55; }
+        100% { stroke-dashoffset: -1400; opacity: 0.15; }
+      }
+      @keyframes pulseBadge {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+
+      .bolt1 { stroke-dasharray: 420; animation: lightningFlash 5.5s ease-in-out infinite; }
+      .bolt2 { stroke-dasharray: 380; animation: lightningFlashAlt 6.8s ease-in-out infinite; }
+      .wings-group { animation: wingFloat 4.2s ease-in-out infinite; }
+      .odm-line { stroke-dasharray: 240 1160; animation: odmSweep 6s linear infinite; }
+      .odm-line-2 { stroke-dasharray: 180 1220; animation: odmSweep 7.5s linear infinite reverse; }
+      .badge-pulse { animation: pulseBadge 3s ease-in-out infinite; }
+
+      .e1 { animation: emberRise 4.2s linear infinite; }
+      .e2 { animation: emberRise 5.4s linear 1.1s infinite; }
+      .e3 { animation: emberRise 3.9s linear 2.2s infinite; }
+      .e4 { animation: emberRise 6.1s linear 0.6s infinite; }
+      .e5 { animation: emberRise 4.8s linear 1.8s infinite; }
+      .e6 { animation: emberRise 5.0s linear 2.9s infinite; }
+      .e7 { animation: emberRise 4.5s linear 0.3s infinite; }
+      .e8 { animation: emberRise 5.7s linear 1.5s infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect width="1200" height="340" fill="url(#bgDark)"/>
+    <rect width="1200" height="340" fill="url(#auraGlow)"/>
+
+    <!-- Subtle Tactical Grid -->
+    <g stroke="#334155" stroke-opacity="0.16" stroke-width="1">
+      <line x1="0" y1="68" x2="1200" y2="68"/>
+      <line x1="0" y1="136" x2="1200" y2="136"/>
+      <line x1="0" y1="204" x2="1200" y2="204"/>
+      <line x1="0" y1="272" x2="1200" y2="272"/>
+      <line x1="200" y1="0" x2="200" y2="340"/>
+      <line x1="400" y1="0" x2="400" y2="340"/>
+      <line x1="600" y1="0" x2="600" y2="340"/>
+      <line x1="800" y1="0" x2="800" y2="340"/>
+      <line x1="1000" y1="0" x2="1000" y2="340"/>
+    </g>
+
+    <!-- Distant Wall Maria Silhouette -->
+    <path d="M0 300 L90 296 L95 270 L135 270 L140 295 L290 292 L296 262 L355 262 L362 294 L620 290 L628 268 L680 268 L686 293 L910 292 L918 264 L980 264 L988 296 L1200 294 L1200 340 L0 340 Z" fill="#05080F" opacity="0.82"/>
+
+    <!-- Animated ODM Gear Grappling Cables -->
+    <path class="odm-line" d="M-40 290 Q 360 110 740 165 T 1240 40" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+    <path class="odm-line-2" d="M-40 70 Q 420 230 820 140 T 1240 270" fill="none" stroke="#22C55E" stroke-width="1.4" stroke-linecap="round"/>
+
+    <!-- Titan Transformation Lightning Bolts -->
+    <path class="bolt1" d="M235 0 L215 62 L248 84 L198 158 L232 174 L172 256 L205 268 L162 338" fill="none" stroke="url(#titanGold)" stroke-width="3.2" stroke-linejoin="round" filter="url(#glowGold)"/>
+    <path class="bolt2" d="M1040 0 L1018 54 L1054 78 L996 152 L1030 168 L982 248 L1012 318" fill="none" stroke="url(#titanGold)" stroke-width="2.6" stroke-linejoin="round" filter="url(#glowGold)"/>
+
+    <!-- Rising Golden Embers -->
+    <g fill="#FACC15" filter="url(#glowGold)">
+      <circle class="e1" cx="140" cy="310" r="2.2"/>
+      <circle class="e2" cx="290" cy="325" r="1.8"/>
+      <circle class="e3" cx="470" cy="318" r="2.4"/>
+      <circle class="e4" cx="650" cy="330" r="1.7"/>
+      <circle class="e5" cx="810" cy="312" r="2.1"/>
+      <circle class="e6" cx="950" cy="328" r="2.5"/>
+      <circle class="e7" cx="1090" cy="315" r="1.9"/>
+      <circle class="e8" cx="380" cy="332" r="1.5"/>
+    </g>
+
+    <!-- Stylized Survey Corps Shield & Wings of Freedom Emblem (Left) -->
+    <g class="wings-group" transform="translate(150, 168)">
+      <!-- Shield -->
+      <path d="M-74 -96 L74 -96 L74 10 C74 64 0 104 0 104 C0 104 -74 64 -74 10 Z" fill="#0F172A" stroke="#334155" stroke-width="3"/>
+      <path d="M-64 -86 L64 -86 L64 6 C64 54 0 90 0 90 C0 90 -64 54 -64 6 Z" fill="none" stroke="#22C55E" stroke-opacity="0.45" stroke-width="1.5"/>
+
+      <!-- Left Blue Wing -->
+      <g fill="url(#wingBlue)" filter="url(#glowBlue)">
+        <path d="M-6 48 C-28 24 -56 -16 -54 -68 C-40 -54 -28 -36 -20 -18 C-34 -42 -42 -62 -38 -76 C-22 -60 -12 -38 -6 -14 C-16 -42 -20 -66 -12 -80 C-2 -58 2 -28 2 14 Z"/>
+        <path d="M-12 52 C-42 36 -60 4 -62 -36 C-48 -20 -34 -2 -18 16 Z" opacity="0.9"/>
+        <path d="M-14 58 C-40 50 -56 30 -60 4 C-44 18 -30 32 -14 42 Z" opacity="0.8"/>
+      </g>
+
+      <!-- Right White/Silver Wing -->
+      <g fill="url(#wingWhite)">
+        <path d="M6 48 C28 24 56 -16 54 -68 C40 -54 28 -36 20 -18 C34 -42 42 -62 38 -76 C22 -60 12 -38 6 -14 C16 -42 20 -66 12 -80 C2 -58 -2 -28 -2 14 Z"/>
+        <path d="M12 52 C42 36 60 4 62 -36 C48 -20 34 -2 18 16 Z" opacity="0.92"/>
+        <path d="M14 58 C40 50 56 30 60 4 C44 18 30 32 14 42 Z" opacity="0.85"/>
+      </g>
+
+      <!-- Center Spine Accent -->
+      <line x1="0" y1="-66" x2="0" y2="62" stroke="#FACC15" stroke-width="2" stroke-opacity="0.85"/>
+    </g>
+
+    <!-- Main Typography (Right) -->
+    <g transform="translate(275, 92)">
+      <!-- Top Tag Pill -->
+      <rect class="badge-pulse" x="0" y="-12" width="335" height="28" rx="14" fill="#15803D" fill-opacity="0.24" stroke="#22C55E" stroke-opacity="0.6" stroke-width="1.2"/>
+      <circle cx="16" cy="2" r="4" fill="#22C55E"/>
+      <text x="28" y="6" fill="#86EFAC" font-size="12.5" class="mono">SCOUT REGIMENT // CODE EXPEDITION</text>
+
+      <!-- Name -->
+      <text x="0" y="66" fill="#F8FAFC" font-size="48" class="title">BURHAN ABDUR RAHMAN</text>
+
+      <!-- Subtitle -->
+      <text x="2" y="102" fill="#93C5FD" font-size="20" class="sub">Full-Stack Developer  •  AI &amp; IoT Engineer  •  MKB UPI</text>
+
+      <!-- Divider Accent -->
+      <rect x="2" y="122" width="160" height="3" rx="1.5" fill="url(#titanGold)"/>
+      <rect x="170" y="122" width="60" height="3" rx="1.5" fill="url(#scoutGreen)"/>
+
+      <!-- Quote -->
+      <text x="2" y="156" fill="#CBD5E1" font-size="15.5" class="mono" opacity="0.92">"Dedicate Your Code — Beyond the Walls of Web, AI, and Embedded Systems."</text>
+
+      <!-- Tech Pills -->
+      <g transform="translate(0, 178)" font-size="12" class="mono">
+        <rect x="0" y="0" width="110" height="26" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-opacity="0.5"/>
+        <text x="55" y="17" fill="#BFDBFE" text-anchor="middle">TypeScript</text>
+
+        <rect x="122" y="0" width="106" height="26" rx="6" fill="#1E293B" stroke="#22C55E" stroke-opacity="0.5"/>
+        <text x="175" y="17" fill="#BBF7D0" text-anchor="middle">Python / AI</text>
+
+        <rect x="240" y="0" width="128" height="26" rx="6" fill="#1E293B" stroke="#F59E0B" stroke-opacity="0.5"/>
+        <text x="304" y="17" fill="#FDE68A" text-anchor="middle">Rust &amp; Flutter</text>
+
+        <rect x="380" y="0" width="120" height="26" rx="6" fill="#1E293B" stroke="#EF4444" stroke-opacity="0.5"/>
+        <text x="440" y="17" fill="#FECACA" text-anchor="middle">ESP32 / IoT</text>
+
+        <rect x="512" y="0" width="128" height="26" rx="6" fill="#1E293B" stroke="#94A3B8" stroke-opacity="0.5"/>
+        <text x="576" y="17" fill="#E2E8F0" text-anchor="middle">Purwakarta, ID</text>
+      </g>
+    </g>
+
+    <!-- Outer Border -->
+    <rect x="1" y="1" width="1198" height="338" rx="18" fill="none" stroke="#1E293B" stroke-width="2"/>
+  </g>
+</svg>
