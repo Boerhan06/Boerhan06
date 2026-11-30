@@ -145,11 +145,11 @@ I love crafting clean, brand-forward websites for local coffee shops, creative s
 
 <br /><br />
 
-<!-- Contribution Activity Graph (Light Parchment Theme) -->
+<!-- Contribution Activity & Profile Summary Card (Light Mode) -->
 <img
-  alt="Boerhan06 Activity Graph"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=Boerhan06&bg_color=FAF6EE&color=1E3A8A&line=166534&point=B45309&area=true&area_color=BBF7D0&hide_border=false&radius=14&custom_title=Boerhan06%20Expedition%20Activity%20Graph"
-  width="96%"
+  alt="Boerhan06 Profile Details & Contribution Graph"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Boerhan06&theme=default"
+  width="92%"
 />
 
 </div>

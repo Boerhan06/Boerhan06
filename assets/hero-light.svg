@@ -155,7 +155,8 @@
     </g>
 
     <!-- LEFT: Survey Corps Wings of Freedom Shield (Ref: Image 4) -->
-    <g class="wings-anim" transform="translate(132, 178)" filter="url(#emblemShadow)">
+    <g transform="translate(132, 178)">
+    <g class="wings-anim" filter="url(#emblemShadow)">
       <!-- Shield Base -->
       <path d="M-66 -92 L66 -92 L66 18 C66 64 0 98 0 98 C0 98 -66 64 -66 18 Z" fill="url(#shieldMetal)" stroke="#1E293B" stroke-width="3"/>
       <!-- 4-Quadrant Inner Frame -->
@@ -175,6 +176,7 @@
         <path d="M2 60 C26 24 44 -28 48 -102 C34 -88 20 -66 12 -46 C26 -58 40 -74 52 -84 C46 -56 32 -28 14 -4 C32 -22 48 -42 60 -56 C52 -28 36 0 16 20 C36 8 52 -10 64 -26 C54 2 38 26 16 42 C34 36 50 22 60 8 C48 34 30 54 6 66 Z"/>
         <path d="M12 68 L48 92 L22 60 Z"/>
       </g>
+    </g>
     </g>
 
     <!-- CENTER: Identity + AoT Emblem Header (Ref: Image 6 & 7) -->
