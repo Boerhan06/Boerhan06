@@ -18,15 +18,15 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=1000&color=FACC15&center=true&vCenter=true&multiline=false&repeat=true&width=840&height=42&lines=Shinzou+wo+Sasageyo!+%E2%80%94+Dedicate+Your+Code;Full-Stack+Developer+%E2%80%A2+AI+%26+IoT+Engineer;Mechatronics+%26+AI+Student+%40+Universitas+Pendidikan+Indonesia;Shipping+Web+Apps%2C+Rust%2FFlutter+Tools%2C+AI+Models+%26+ESP32+Systems"
+    srcset="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=20&duration=3200&pause=1000&color=FACC15&center=true&vCenter=true&multiline=false&repeat=true&width=840&height=42&lines=Shinzou+wo+Sasageyo!+%E2%80%94+Dedicate+Your+Code;Full-Stack+Developer+%E2%80%A2+AI+%26+IoT+Engineer;Mechatronics+%26+AI+Student+%40+Universitas+Pendidikan+Indonesia;Shipping+Web+Apps%2C+Rust%2FFlutter+Tools%2C+AI+Models+%26+ESP32+Systems"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=1000&color=1E3A8A&center=true&vCenter=true&multiline=false&repeat=true&width=840&height=42&lines=Shinzou+wo+Sasageyo!+%E2%80%94+Dedicate+Your+Code;Full-Stack+Developer+%E2%80%A2+AI+%26+IoT+Engineer;Mechatronics+%26+AI+Student+%40+Universitas+Pendidikan+Indonesia;Shipping+Web+Apps%2C+Rust%2FFlutter+Tools%2C+AI+Models+%26+ESP32+Systems"
+    srcset="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=20&duration=3200&pause=1000&color=1E3A8A&center=true&vCenter=true&multiline=false&repeat=true&width=840&height=42&lines=Shinzou+wo+Sasageyo!+%E2%80%94+Dedicate+Your+Code;Full-Stack+Developer+%E2%80%A2+AI+%26+IoT+Engineer;Mechatronics+%26+AI+Student+%40+Universitas+Pendidikan+Indonesia;Shipping+Web+Apps%2C+Rust%2FFlutter+Tools%2C+AI+Models+%26+ESP32+Systems"
   />
   <img
     alt="Animated Typing Tagline"
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=1000&color=1E3A8A&center=true&vCenter=true&multiline=false&repeat=true&width=840&height=42&lines=Shinzou+wo+Sasageyo!+%E2%80%94+Dedicate+Your+Code;Full-Stack+Developer+%E2%80%A2+AI+%26+IoT+Engineer;Mechatronics+%26+AI+Student+%40+Universitas+Pendidikan+Indonesia;Shipping+Web+Apps%2C+Rust%2FFlutter+Tools%2C+AI+Models+%26+ESP32+Systems"
+    src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=20&duration=3200&pause=1000&color=1E3A8A&center=true&vCenter=true&multiline=false&repeat=true&width=840&height=42&lines=Shinzou+wo+Sasageyo!+%E2%80%94+Dedicate+Your+Code;Full-Stack+Developer+%E2%80%A2+AI+%26+IoT+Engineer;Mechatronics+%26+AI+Student+%40+Universitas+Pendidikan+Indonesia;Shipping+Web+Apps%2C+Rust%2FFlutter+Tools%2C+AI+Models+%26+ESP32+Systems"
   />
 </picture>
 
@@ -168,60 +168,7 @@ I love crafting clean, brand-forward websites for local coffee shops, creative s
 
 <div align="center">
 
-<!-- GitHub Stats & Top Languages (Adaptive Light & Dark, Light Fallback) -->
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats.vercel.app/api?username=Boerhan06&show_icons=true&border_radius=14&border_color=1E293B&bg_color=0B111C&title_color=FACC15&icon_color=22C55E&text_color=E2E8F0&ring_color=3B82F6"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://github-readme-stats.vercel.app/api?username=Boerhan06&show_icons=true&border_radius=14&border_color=E2D9C8&bg_color=FAF6EE&title_color=1E3A8A&icon_color=166534&text_color=1E293B&ring_color=B45309"
-  />
-  <img
-    height="172"
-    alt="Boerhan06 GitHub Stats"
-    src="https://github-readme-stats.vercel.app/api?username=Boerhan06&show_icons=true&border_radius=14&border_color=E2D9C8&bg_color=FAF6EE&title_color=1E3A8A&icon_color=166534&text_color=1E293B&ring_color=B45309"
-  />
-</picture>
-&nbsp;
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Boerhan06&layout=compact&langs_count=8&border_radius=14&border_color=1E293B&bg_color=0B111C&title_color=FACC15&text_color=E2E8F0"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Boerhan06&layout=compact&langs_count=8&border_radius=14&border_color=E2D9C8&bg_color=FAF6EE&title_color=1E3A8A&text_color=1E293B"
-  />
-  <img
-    height="172"
-    alt="Boerhan06 Top Languages"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Boerhan06&layout=compact&langs_count=8&border_radius=14&border_color=E2D9C8&bg_color=FAF6EE&title_color=1E3A8A&text_color=1E293B"
-  />
-</picture>
-
-<br /><br />
-
-<!-- GitHub Streak Stats (Adaptive Light & Dark, Light Fallback) -->
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://streak-stats.demolab.com?user=Boerhan06&border_radius=14&stroke=1E293B&background=0B111C&ring=FACC15&fire=22C55E&currStreakLabel=93C5FD&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://streak-stats.demolab.com?user=Boerhan06&border_radius=14&stroke=E2D9C8&background=FAF6EE&ring=B45309&fire=166534&currStreakLabel=1E3A8A&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B"
-  />
-  <img
-    alt="Boerhan06 GitHub Streak"
-    src="https://streak-stats.demolab.com?user=Boerhan06&border_radius=14&stroke=E2D9C8&background=FAF6EE&ring=B45309&fire=166534&currStreakLabel=1E3A8A&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B"
-  />
-</picture>
-
-<br /><br />
-
-<!-- Contribution Activity & Profile Summary Card (Adaptive Light & Dark) -->
+<!-- Row 1: Full-Width Contribution Activity & Profile Summary -->
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
@@ -234,7 +181,61 @@ I love crafting clean, brand-forward websites for local coffee shops, creative s
   <img
     alt="Boerhan06 Profile Details & Contribution Graph"
     src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Boerhan06&theme=default"
-    width="92%"
+    width="94%"
+  />
+</picture>
+
+<br />
+
+<!-- Row 2: Symmetric 2-Column Stats & Top Languages Grid (Zero Rate-Limit Errors) -->
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Boerhan06&theme=github_dark"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Boerhan06&theme=default"
+  />
+  <img
+    alt="Boerhan06 GitHub Stats"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Boerhan06&theme=default"
+    width="46.5%"
+  />
+</picture>
+&nbsp;
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Boerhan06&theme=github_dark"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Boerhan06&theme=default"
+  />
+  <img
+    alt="Boerhan06 Top Languages by Repository"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Boerhan06&theme=default"
+    width="46.5%"
+  />
+</picture>
+
+<br /><br />
+
+<!-- Row 3: GitHub Streak Stats (Adaptive Light & Dark) -->
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://streak-stats.demolab.com?user=Boerhan06&border_radius=12&stroke=30363D&background=0D1117&ring=FACC15&fire=22C55E&currStreakLabel=93C5FD&sideLabels=C9D1D9&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=8B949E"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://streak-stats.demolab.com?user=Boerhan06&border_radius=12&stroke=E5E7EB&background=FFFFFF&ring=B45309&fire=166534&currStreakLabel=1E3A8A&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B"
+  />
+  <img
+    alt="Boerhan06 GitHub Streak"
+    src="https://streak-stats.demolab.com?user=Boerhan06&border_radius=12&stroke=E5E7EB&background=FFFFFF&ring=B45309&fire=166534&currStreakLabel=1E3A8A&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B"
+    width="62%"
   />
 </picture>
 

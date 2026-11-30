@@ -15,8 +15,8 @@
       <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#0F172A" flood-opacity="0.16"/>
     </filter>
     <style>
-      .t { font-family: 'Segoe UI', -apple-system, sans-serif; font-weight: 800; font-size: 13.5px; }
-      .s { font-family: 'Segoe UI', -apple-system, sans-serif; font-weight: 500; font-size: 11.5px; }
+      .t { font-family: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 800; font-size: 13.5px; }
+      .s { font-family: 'Inter', 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 500; font-size: 11.5px; }
       @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
       .c1 { animation: floatSlow 4.0s ease-in-out infinite; }
       .c2 { animation: floatSlow 4.4s ease-in-out 0.4s infinite; }

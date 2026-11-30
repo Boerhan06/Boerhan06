@@ -34,7 +34,7 @@
     <style>
       .kanji { font-family: 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif; font-weight: 900; letter-spacing: 8px; }
       .aot-sub { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; letter-spacing: 4px; }
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .mono { font-family: 'Inter', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       @keyframes waveShift {
         0% { transform: translateX(0px); }
         50% { transform: translateX(-55px); }

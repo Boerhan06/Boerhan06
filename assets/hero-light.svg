@@ -78,9 +78,9 @@
     </clipPath>
 
     <style>
-      .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: 1.4px; }
-      .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 600; letter-spacing: 0.4px; }
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-family: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 800; letter-spacing: 1.4px; }
+      .sub { font-family: 'Inter', 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 600; letter-spacing: 0.4px; }
+      .mono { font-family: 'Inter', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       .aot-en { font-family: Georgia, 'Times New Roman', serif; font-weight: 900; letter-spacing: 1.8px; }
       .aot-jp { font-family: 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif; font-weight: 900; letter-spacing: 3px; }
 
