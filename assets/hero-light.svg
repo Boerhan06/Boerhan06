@@ -1,192 +1,267 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Burhan Abdur Rahman - Survey Corps Inspired Animated Hero Banner (Light)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 365" width="1200" height="365" role="img" aria-label="Burhan Abdur Rahman - Attack on Titan Light Mode Animated Hero Banner">
   <defs>
-    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FBF8F3"/>
-      <stop offset="50%" stop-color="#F3ECE1"/>
-      <stop offset="100%" stop-color="#E9F2EC"/>
-    </linearGradient>
-    <linearGradient id="wingBlueL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="100%" stop-color="#1E3A8A"/>
-    </linearGradient>
-    <linearGradient id="wingSilverL" x1="0%" y1="0%" x2="100%" y2="100%">
+    <!-- Soft Warm Parchment Light Background -->
+    <linearGradient id="bgHeroL" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#EDF4EE"/>
+    </linearGradient>
+    <radialGradient id="warmGlowL" cx="22%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Survey Corps Shield & Wings Gradients -->
+    <linearGradient id="shieldMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E5E7EB"/>
       <stop offset="100%" stop-color="#CBD5E1"/>
     </linearGradient>
-    <linearGradient id="titanBronzeL" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="wingBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0F2D6B"/>
+    </linearGradient>
+    <linearGradient id="wingWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+
+    <!-- Basement Key Antique Bronze Gradients (Ref: Image 5) -->
+    <linearGradient id="bronzeKey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A24B"/>
+      <stop offset="45%" stop-color="#8C672A"/>
+      <stop offset="100%" stop-color="#4A3310"/>
+    </linearGradient>
+    <linearGradient id="bronzeHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#A16207"/>
+    </linearGradient>
+
+    <!-- AoT Distressed Metallic Typography Gradient (Ref: Image 6 & 7) -->
+    <linearGradient id="aotSteel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="45%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="fireBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B91C1C" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#DC2626"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="75%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#B91C1C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titanGold" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#B45309"/>
       <stop offset="50%" stop-color="#F59E0B"/>
       <stop offset="100%" stop-color="#9A3412"/>
     </linearGradient>
-    <linearGradient id="scoutGreenL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#166534"/>
-      <stop offset="100%" stop-color="#15803D"/>
-    </linearGradient>
-    <radialGradient id="auraLight" cx="20%" cy="50%" r="42%">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#1D4ED8" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#FBF8F3" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="glowAmberL" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <clipPath id="cardClipL">
-      <rect x="0" y="0" width="1200" height="340" rx="18"/>
-    </clipPath>
-    <style>
-      .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: 1.5px; }
-      .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 600; letter-spacing: 0.6px; }
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
 
-      @keyframes lightningFlash {
-        0%, 62%, 68%, 100% { opacity: 0.12; stroke-dashoffset: 420; }
-        64% { opacity: 0.95; stroke-dashoffset: 0; }
-        66% { opacity: 0.35; stroke-dashoffset: 0; }
-        67% { opacity: 0.9; stroke-dashoffset: 0; }
-      }
-      @keyframes lightningFlashAlt {
-        0%, 28%, 34%, 100% { opacity: 0.1; stroke-dashoffset: 380; }
-        30% { opacity: 0.9; stroke-dashoffset: 0; }
-        32% { opacity: 0.3; stroke-dashoffset: 0; }
-        33% { opacity: 0.85; stroke-dashoffset: 0; }
-      }
+    <!-- Layered Shadows -->
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="116%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1E293B" flood-opacity="0.10"/>
+    </filter>
+    <filter id="emblemShadow" x="-25%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+    <filter id="keyShadow" x="-30%" y="-20%" width="160%" height="150%">
+      <feDropShadow dx="3" dy="8" stdDeviation="5" flood-color="#451A03" flood-opacity="0.22"/>
+    </filter>
+    <filter id="aotLogoShadow" x="-20%" y="-30%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#0F172A" flood-opacity="0.32"/>
+    </filter>
+    <filter id="pillShadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+
+    <clipPath id="heroClip">
+      <rect x="14" y="10" width="1172" height="335" rx="22"/>
+    </clipPath>
+
+    <style>
+      .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: 1.4px; }
+      .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 600; letter-spacing: 0.4px; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .aot-en { font-family: Georgia, 'Times New Roman', serif; font-weight: 900; letter-spacing: 1.8px; }
+      .aot-jp { font-family: 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif; font-weight: 900; letter-spacing: 3px; }
+
       @keyframes wingFloat {
         0%, 100% { transform: translateY(0px); }
         50% { transform: translateY(-6px); }
       }
-      @keyframes emberRise {
+      @keyframes keySway {
+        0%, 100% { transform: rotate(-5deg); }
+        50% { transform: rotate(5deg); }
+      }
+      @keyframes boltFlash {
+        0%, 66%, 72%, 100% { opacity: 0.08; stroke-dashoffset: 380; }
+        68% { opacity: 0.85; stroke-dashoffset: 0; }
+        70% { opacity: 0.25; stroke-dashoffset: 0; }
+        71% { opacity: 0.80; stroke-dashoffset: 0; }
+      }
+      @keyframes odmCable {
+        0% { stroke-dashoffset: 1300; opacity: 0.16; }
+        50% { stroke-dashoffset: 0; opacity: 0.48; }
+        100% { stroke-dashoffset: -1300; opacity: 0.16; }
+      }
+      @keyframes emberFloat {
         0% { transform: translateY(0px) translateX(0px); opacity: 0; }
-        20% { opacity: 0.8; }
-        80% { opacity: 0.45; }
-        100% { transform: translateY(-140px) translateX(24px); opacity: 0; }
-      }
-      @keyframes odmSweep {
-        0% { stroke-dashoffset: 1400; opacity: 0.2; }
-        50% { stroke-dashoffset: 0; opacity: 0.6; }
-        100% { stroke-dashoffset: -1400; opacity: 0.2; }
-      }
-      @keyframes pulseBadge {
-        0%, 100% { opacity: 0.85; }
-        50% { opacity: 1; }
+        25% { opacity: 0.75; }
+        75% { opacity: 0.35; }
+        100% { transform: translateY(-130px) translateX(22px); opacity: 0; }
       }
 
-      .bolt1 { stroke-dasharray: 420; animation: lightningFlash 5.5s ease-in-out infinite; }
-      .bolt2 { stroke-dasharray: 380; animation: lightningFlashAlt 6.8s ease-in-out infinite; }
-      .wings-group { animation: wingFloat 4.2s ease-in-out infinite; }
-      .odm-line { stroke-dasharray: 240 1160; animation: odmSweep 6s linear infinite; }
-      .odm-line-2 { stroke-dasharray: 180 1220; animation: odmSweep 7.5s linear infinite reverse; }
-      .badge-pulse { animation: pulseBadge 3s ease-in-out infinite; }
-
-      .e1 { animation: emberRise 4.2s linear infinite; }
-      .e2 { animation: emberRise 5.4s linear 1.1s infinite; }
-      .e3 { animation: emberRise 3.9s linear 2.2s infinite; }
-      .e4 { animation: emberRise 6.1s linear 0.6s infinite; }
-      .e5 { animation: emberRise 4.8s linear 1.8s infinite; }
-      .e6 { animation: emberRise 5.0s linear 2.9s infinite; }
-      .e7 { animation: emberRise 4.5s linear 0.3s infinite; }
+      .wings-anim { animation: wingFloat 4.4s ease-in-out infinite; }
+      .key-anim { transform-origin: 1084px 56px; animation: keySway 5.2s ease-in-out infinite; }
+      .bolt { stroke-dasharray: 380; animation: boltFlash 6.2s ease-in-out infinite; }
+      .cable { stroke-dasharray: 220 1080; animation: odmCable 7s linear infinite; }
+      .e1 { animation: emberFloat 4.6s linear infinite; }
+      .e2 { animation: emberFloat 5.8s linear 1.3s infinite; }
+      .e3 { animation: emberFloat 4.1s linear 2.4s infinite; }
+      .e4 { animation: emberFloat 5.2s linear 0.7s infinite; }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClipL)">
-    <!-- Parchment Background -->
-    <rect width="1200" height="340" fill="url(#bgLight)"/>
-    <rect width="1200" height="340" fill="url(#auraLight)"/>
+  <!-- Card Container with Soft Elevation Shadow -->
+  <rect x="14" y="10" width="1172" height="335" rx="22" fill="url(#bgHeroL)" filter="url(#cardShadow)"/>
 
-    <!-- Tactical Parchment Grid -->
-    <g stroke="#94A3B8" stroke-opacity="0.2" stroke-width="1">
-      <line x1="0" y1="68" x2="1200" y2="68"/>
-      <line x1="0" y1="136" x2="1200" y2="136"/>
-      <line x1="0" y1="204" x2="1200" y2="204"/>
-      <line x1="0" y1="272" x2="1200" y2="272"/>
-      <line x1="200" y1="0" x2="200" y2="340"/>
-      <line x1="400" y1="0" x2="400" y2="340"/>
-      <line x1="600" y1="0" x2="600" y2="340"/>
-      <line x1="800" y1="0" x2="800" y2="340"/>
-      <line x1="1000" y1="0" x2="1000" y2="340"/>
+  <g clip-path="url(#heroClip)">
+    <rect x="14" y="10" width="1172" height="335" fill="url(#warmGlowL)"/>
+
+    <!-- Subtle Drafting Grid -->
+    <g stroke="#94A3B8" stroke-opacity="0.16" stroke-width="1">
+      <line x1="14" y1="78" x2="1186" y2="78"/>
+      <line x1="14" y1="146" x2="1186" y2="146"/>
+      <line x1="14" y1="214" x2="1186" y2="214"/>
+      <line x1="14" y1="282" x2="1186" y2="282"/>
+      <line x1="220" y1="10" x2="220" y2="345"/>
+      <line x1="460" y1="10" x2="460" y2="345"/>
+      <line x1="700" y1="10" x2="700" y2="345"/>
+      <line x1="940" y1="10" x2="940" y2="345"/>
     </g>
 
-    <!-- Distant Wall Maria Silhouette -->
-    <path d="M0 302 L90 298 L95 274 L135 274 L140 296 L290 294 L296 266 L355 266 L362 295 L620 292 L628 270 L680 270 L686 294 L910 293 L918 268 L980 268 L988 296 L1200 295 L1200 340 L0 340 Z" fill="#D6CEC0" opacity="0.65"/>
+    <!-- Soft Wall Maria Silhouette -->
+    <path d="M14 312 L105 308 L112 284 L152 284 L158 307 L320 304 L328 278 L385 278 L392 306 L650 302 L658 282 L712 282 L718 305 L955 303 L964 280 L1022 280 L1030 307 L1186 305 L1186 345 L14 345 Z" fill="#E3DDD1" opacity="0.72"/>
 
-    <!-- Animated ODM Gear Cables -->
-    <path class="odm-line" d="M-40 290 Q 360 110 740 165 T 1240 40" fill="none" stroke="#1D4ED8" stroke-width="1.6" stroke-linecap="round"/>
-    <path class="odm-line-2" d="M-40 70 Q 420 230 820 140 T 1240 270" fill="none" stroke="#15803D" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- Animated ODM Cable & Titan Lightning -->
+    <path class="cable" d="M-20 285 Q 380 120 760 175 T 1220 55" fill="none" stroke="#1D4ED8" stroke-width="1.5" stroke-linecap="round"/>
+    <path class="bolt" d="M242 10 L224 68 L254 88 L208 158 L240 174 L188 252 L214 335" fill="none" stroke="url(#titanGold)" stroke-width="2.6" stroke-linejoin="round"/>
 
-    <!-- Titan Lightning Arcs -->
-    <path class="bolt1" d="M235 0 L215 62 L248 84 L198 158 L232 174 L172 256 L205 268 L162 338" fill="none" stroke="url(#titanBronzeL)" stroke-width="3" stroke-linejoin="round" filter="url(#glowAmberL)"/>
-    <path class="bolt2" d="M1040 0 L1018 54 L1054 78 L996 152 L1030 168 L982 248 L1012 318" fill="none" stroke="url(#titanBronzeL)" stroke-width="2.4" stroke-linejoin="round" filter="url(#glowAmberL)"/>
-
-    <!-- Floating Warm Embers -->
+    <!-- Subtle Floating Warm Embers -->
     <g fill="#D97706">
-      <circle class="e1" cx="140" cy="310" r="2.2"/>
-      <circle class="e2" cx="290" cy="325" r="1.8"/>
-      <circle class="e3" cx="470" cy="318" r="2.4"/>
-      <circle class="e4" cx="650" cy="330" r="1.7"/>
-      <circle class="e5" cx="810" cy="312" r="2.1"/>
-      <circle class="e6" cx="950" cy="328" r="2.3"/>
-      <circle class="e7" cx="1090" cy="315" r="1.9"/>
+      <circle class="e1" cx="195" cy="320" r="2.2"/>
+      <circle class="e2" cx="430" cy="330" r="1.9"/>
+      <circle class="e3" cx="690" cy="322" r="2.3"/>
+      <circle class="e4" cx="920" cy="328" r="2.0"/>
     </g>
 
-    <!-- Stylized Survey Corps Shield & Wings of Freedom Emblem (Left) -->
-    <g class="wings-group" transform="translate(150, 168)">
-      <path d="M-74 -96 L74 -96 L74 10 C74 64 0 104 0 104 C0 104 -74 64 -74 10 Z" fill="#1E293B" stroke="#166534" stroke-width="3"/>
-      <path d="M-64 -86 L64 -86 L64 6 C64 54 0 90 0 90 C0 90 -64 54 -64 6 Z" fill="none" stroke="#86EFAC" stroke-opacity="0.5" stroke-width="1.5"/>
+    <!-- LEFT: Survey Corps Wings of Freedom Shield (Ref: Image 4) -->
+    <g class="wings-anim" transform="translate(132, 178)" filter="url(#emblemShadow)">
+      <!-- Shield Base -->
+      <path d="M-66 -92 L66 -92 L66 18 C66 64 0 98 0 98 C0 98 -66 64 -66 18 Z" fill="url(#shieldMetal)" stroke="#1E293B" stroke-width="3"/>
+      <!-- 4-Quadrant Inner Frame -->
+      <path d="M-56 -82 L-4 -82 L-4 -8 L-56 -8 Z" fill="#D5DBE2" stroke="#1E293B" stroke-width="2"/>
+      <path d="M4 -82 L56 -82 L56 -8 L4 -8 Z" fill="#D5DBE2" stroke="#1E293B" stroke-width="2"/>
+      <path d="M-56 0 L-4 0 L-4 82 C-26 68 -56 42 -56 14 Z" fill="#D5DBE2" stroke="#1E293B" stroke-width="2"/>
+      <path d="M4 0 L56 0 L56 14 C56 42 26 68 4 82 Z" fill="#D5DBE2" stroke="#1E293B" stroke-width="2"/>
 
-      <!-- Left Blue Wing -->
-      <g fill="url(#wingBlueL)">
-        <path d="M-6 48 C-28 24 -56 -16 -54 -68 C-40 -54 -28 -36 -20 -18 C-34 -42 -42 -62 -38 -76 C-22 -60 -12 -38 -6 -14 C-16 -42 -20 -66 -12 -80 C-2 -58 2 -28 2 14 Z"/>
-        <path d="M-12 52 C-42 36 -60 4 -62 -36 C-48 -20 -34 -2 -18 16 Z" opacity="0.92"/>
-        <path d="M-14 58 C-40 50 -56 30 -60 4 C-44 18 -30 32 -14 42 Z" opacity="0.85"/>
+      <!-- Left Blue Feathered Wing -->
+      <g fill="url(#wingBlue)" stroke="#0F172A" stroke-width="1.3" stroke-linejoin="round">
+        <path d="M-2 60 C-26 24 -44 -28 -48 -102 C-34 -88 -20 -66 -12 -46 C-26 -58 -40 -74 -52 -84 C-46 -56 -32 -28 -14 -4 C-32 -22 -48 -42 -60 -56 C-52 -28 -36 0 -16 20 C-36 8 -52 -10 -64 -26 C-54 2 -38 26 -16 42 C-34 36 -50 22 -60 8 C-48 34 -30 54 -6 66 Z"/>
+        <path d="M-12 68 L-48 92 L-22 60 Z"/>
       </g>
 
-      <!-- Right White Wing -->
-      <g fill="url(#wingSilverL)">
-        <path d="M6 48 C28 24 56 -16 54 -68 C40 -54 28 -36 20 -18 C34 -42 42 -62 38 -76 C22 -60 12 -38 6 -14 C16 -42 20 -66 12 -80 C2 -58 -2 -28 -2 14 Z"/>
-        <path d="M12 52 C42 36 60 4 62 -36 C48 -20 34 -2 18 16 Z" opacity="0.95"/>
-        <path d="M14 58 C40 50 56 30 60 4 C44 18 30 32 14 42 Z" opacity="0.9"/>
-      </g>
-
-      <line x1="0" y1="-66" x2="0" y2="62" stroke="#F59E0B" stroke-width="2"/>
-    </g>
-
-    <!-- Main Typography (Right) -->
-    <g transform="translate(275, 92)">
-      <rect class="badge-pulse" x="0" y="-12" width="335" height="28" rx="14" fill="#166534" fill-opacity="0.12" stroke="#15803D" stroke-opacity="0.55" stroke-width="1.2"/>
-      <circle cx="16" cy="2" r="4" fill="#15803D"/>
-      <text x="28" y="6" fill="#14532D" font-size="12.5" class="mono">SCOUT REGIMENT // CODE EXPEDITION</text>
-
-      <text x="0" y="66" fill="#0F172A" font-size="48" class="title">BURHAN ABDUR RAHMAN</text>
-
-      <text x="2" y="102" fill="#1E3A8A" font-size="20" class="sub">Full-Stack Developer  •  AI &amp; IoT Engineer  •  MKB UPI</text>
-
-      <rect x="2" y="122" width="160" height="3" rx="1.5" fill="url(#titanBronzeL)"/>
-      <rect x="170" y="122" width="60" height="3" rx="1.5" fill="url(#scoutGreenL)"/>
-
-      <text x="2" y="156" fill="#334155" font-size="15.5" class="mono">"Dedicate Your Code — Beyond the Walls of Web, AI, and Embedded Systems."</text>
-
-      <g transform="translate(0, 178)" font-size="12" class="mono">
-        <rect x="0" y="0" width="110" height="26" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.45"/>
-        <text x="55" y="17" fill="#1E3A8A" text-anchor="middle">TypeScript</text>
-
-        <rect x="122" y="0" width="106" height="26" rx="6" fill="#FFFFFF" stroke="#15803D" stroke-opacity="0.45"/>
-        <text x="175" y="17" fill="#14532D" text-anchor="middle">Python / AI</text>
-
-        <rect x="240" y="0" width="128" height="26" rx="6" fill="#FFFFFF" stroke="#B45309" stroke-opacity="0.45"/>
-        <text x="304" y="17" fill="#92400E" text-anchor="middle">Rust &amp; Flutter</text>
-
-        <rect x="380" y="0" width="120" height="26" rx="6" fill="#FFFFFF" stroke="#B91C1C" stroke-opacity="0.45"/>
-        <text x="440" y="17" fill="#991B1B" text-anchor="middle">ESP32 / IoT</text>
-
-        <rect x="512" y="0" width="128" height="26" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-opacity="0.45"/>
-        <text x="576" y="17" fill="#334155" text-anchor="middle">Purwakarta, ID</text>
+      <!-- Right White Feathered Wing -->
+      <g fill="url(#wingWhite)" stroke="#0F172A" stroke-width="1.3" stroke-linejoin="round">
+        <path d="M2 60 C26 24 44 -28 48 -102 C34 -88 20 -66 12 -46 C26 -58 40 -74 52 -84 C46 -56 32 -28 14 -4 C32 -22 48 -42 60 -56 C52 -28 36 0 16 20 C36 8 52 -10 64 -26 C54 2 38 26 16 42 C34 36 50 22 60 8 C48 34 30 54 6 66 Z"/>
+        <path d="M12 68 L48 92 L22 60 Z"/>
       </g>
     </g>
 
-    <!-- Outer Border -->
-    <rect x="1" y="1" width="1198" height="338" rx="18" fill="none" stroke="#D6CEC0" stroke-width="2"/>
+    <!-- CENTER: Identity + AoT Emblem Header (Ref: Image 6 & 7) -->
+    <g transform="translate(248, 62)">
+      <!-- Attack on Titan Distressed Steel Badge (Ref: Image 6 & 7) -->
+      <g filter="url(#aotLogoShadow)">
+        <rect x="0" y="-12" width="290" height="36" rx="8" fill="#1E293B" fill-opacity="0.92"/>
+        <text x="16" y="13" fill="url(#aotSteel)" font-size="18" class="aot-en">Attack on Titan</text>
+        <text x="192" y="12" fill="#E2E8F0" font-size="14" class="aot-jp">進撃の巨人</text>
+        <!-- Iconic Crimson Diagonal Slash -->
+        <path d="M12 18 L184 -4" stroke="#DC2626" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+        <!-- Glowing Fiery Underline (Ref: Image 7) -->
+        <rect x="14" y="21" width="262" height="2.2" rx="1" fill="url(#fireBar)"/>
+      </g>
+
+      <!-- Scout Tag -->
+      <rect x="304" y="-6" width="252" height="26" rx="13" fill="#15803D" fill-opacity="0.12" stroke="#15803D" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="320" cy="7" r="4" fill="#16A34A"/>
+      <text x="332" y="11" fill="#14532D" font-size="11.5" class="mono">SCOUT REGIMENT // CODE</text>
+
+      <!-- Main Name -->
+      <text x="0" y="76" fill="#0F172A" font-size="46" class="title">BURHAN ABDUR RAHMAN</text>
+
+      <!-- Subtitle -->
+      <text x="2" y="110" fill="#1E3A8A" font-size="19" class="sub">Full-Stack Developer  •  AI &amp; IoT Engineer  •  MKB UPI</text>
+
+      <!-- Accent Bar -->
+      <rect x="2" y="128" width="150" height="3.5" rx="1.75" fill="url(#titanGold)"/>
+      <rect x="160" y="128" width="66" height="3.5" rx="1.75" fill="#15803D"/>
+
+      <!-- Quote -->
+      <text x="2" y="160" fill="#334155" font-size="14.5" class="mono">"Dedicate Your Code — Beyond the Walls of Web, AI, and Embedded Systems."</text>
+
+      <!-- Crisp Light Tech Pills with Soft Drop Shadow -->
+      <g transform="translate(0, 184)" font-size="12" class="mono" filter="url(#pillShadow)">
+        <rect x="0" y="0" width="108" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="54" y="18" fill="#1E3A8A" text-anchor="middle" font-weight="600">TypeScript</text>
+
+        <rect x="120" y="0" width="108" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="174" y="18" fill="#166534" text-anchor="middle" font-weight="600">Python / AI</text>
+
+        <rect x="240" y="0" width="128" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="304" y="18" fill="#92400E" text-anchor="middle" font-weight="600">Rust &amp; Flutter</text>
+
+        <rect x="380" y="0" width="118" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="439" y="18" fill="#991B1B" text-anchor="middle" font-weight="600">ESP32 / IoT</text>
+
+        <rect x="510" y="0" width="132" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="576" y="18" fill="#334155" text-anchor="middle" font-weight="600">Purwakarta, ID</text>
+      </g>
+    </g>
+
+    <!-- RIGHT: Eren's Basement Key Accessory (Ref: Image 5) with Pendulum Animation & Shadow -->
+    <g class="key-anim" filter="url(#keyShadow)">
+      <!-- Cord String Loop -->
+      <path d="M1086 98 C1094 148 1094 214 1084 246 C1075 256 1068 242 1072 212 C1076 172 1080 132 1083 98" fill="none" stroke="#64748B" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M1086 98 C1094 148 1094 214 1084 246" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linecap="round"/>
+      <!-- Knot -->
+      <ellipse cx="1081" cy="242" rx="6" ry="4.5" fill="#475569" stroke="#1E293B" stroke-width="1.2"/>
+
+      <!-- Tilted Antique Bronze Key -->
+      <g transform="translate(1078, 92) rotate(28)">
+        <!-- Diamond Bow -->
+        <path d="M0 -34 L26 0 L0 34 L-26 0 Z M0 -17 L13 0 L0 17 L-13 0 Z" fill="url(#bronzeKey)" fill-rule="evenodd" stroke="#291A06" stroke-width="2"/>
+        <!-- 3 Iconic Spherical Knobs -->
+        <circle cx="0" cy="-37" r="10.5" fill="url(#bronzeKey)" stroke="#291A06" stroke-width="2"/>
+        <circle cx="-3" cy="-40" r="3" fill="url(#bronzeHighlight)" opacity="0.85"/>
+        <circle cx="29" cy="0" r="10.5" fill="url(#bronzeKey)" stroke="#291A06" stroke-width="2"/>
+        <circle cx="26" cy="-3" r="3" fill="url(#bronzeHighlight)" opacity="0.85"/>
+        <circle cx="-29" cy="0" r="10.5" fill="url(#bronzeKey)" stroke="#291A06" stroke-width="2"/>
+        <circle cx="-32" cy="-3" r="3" fill="url(#bronzeHighlight)" opacity="0.85"/>
+
+        <!-- Collar Rings -->
+        <rect x="-11" y="32" width="22" height="8" rx="4" fill="url(#bronzeKey)" stroke="#291A06" stroke-width="1.8"/>
+        <rect x="-8" y="40" width="16" height="16" rx="2" fill="url(#bronzeKey)" stroke="#291A06" stroke-width="1.8"/>
+        <rect x="-10" y="56" width="20" height="6" rx="3" fill="url(#bronzeKey)" stroke="#291A06" stroke-width="1.8"/>
+
+        <!-- Key Shaft -->
+        <rect x="-6.5" y="62" width="13" height="122" rx="3" fill="url(#bronzeKey)" stroke="#291A06" stroke-width="2"/>
+        <line x1="-2.2" y1="66" x2="-2.2" y2="178" stroke="#FDE68A" stroke-width="1.6" opacity="0.65"/>
+
+        <!-- Key Bit / Teeth -->
+        <path d="M6.5 138 L34 138 L34 148 L22 148 L22 155 L34 155 L34 166 L20 166 L20 173 L32 173 L32 182 L6.5 182 Z" fill="url(#bronzeKey)" stroke="#291A06" stroke-width="2" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <!-- Crisp Light Border -->
+    <rect x="14.5" y="10.5" width="1171" height="334" rx="22" fill="none" stroke="#E2D9C8" stroke-width="1.8"/>
   </g>
 </svg>
