@@ -138,9 +138,9 @@ I love crafting clean, brand-forward websites for local coffee shops, creative s
   **Languages & Core**
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,rust,dart,cpp,java,php,html,css&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,rust,dart,cpp,java,php,html,css&theme=light" />
-    <img alt="Programming Languages" src="https://skillicons.dev/icons?i=ts,js,py,rust,dart,cpp,java,php,html,css&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Crust%2Cdart%2Ccpp%2Cjava%2Cphp%2Chtml%2Ccss&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Crust%2Cdart%2Ccpp%2Cjava%2Cphp%2Chtml%2Ccss&theme=light" />
+    <img alt="Programming Languages" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Crust%2Cdart%2Ccpp%2Cjava%2Cphp%2Chtml%2Ccss&theme=light" />
   </picture>
 
   <br /><br />
@@ -148,9 +148,9 @@ I love crafting clean, brand-forward websites for local coffee shops, creative s
   **Frameworks, AI / IoT & Dev Tools**
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,fastapi,nodejs,arduino,opencv,pytorch,git,github,vscode,linux&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,fastapi,nodejs,arduino,opencv,pytorch,git,github,vscode,linux&theme=light" />
-    <img alt="Frameworks and Tools" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,fastapi,nodejs,arduino,opencv,pytorch,git,github,vscode,linux&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cflutter%2Cfastapi%2Cnodejs%2Carduino%2Copencv%2Cpytorch%2Cgit%2Cgithub%2Cvscode%2Clinux&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cflutter%2Cfastapi%2Cnodejs%2Carduino%2Copencv%2Cpytorch%2Cgit%2Cgithub%2Cvscode%2Clinux&theme=light" />
+    <img alt="Frameworks and Tools" src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cflutter%2Cfastapi%2Cnodejs%2Carduino%2Copencv%2Cpytorch%2Cgit%2Cgithub%2Cvscode%2Clinux&theme=light" />
   </picture>
 </div>
 
