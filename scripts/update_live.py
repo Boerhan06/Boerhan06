@@ -122,10 +122,11 @@ def compute_streaks(days: list[tuple[str, int]]) -> dict:
         else:
             run = 0
 
-    # Current streak (allow today to have 0 commits if yesterday had > 0)
-    today_utc = dt.datetime.now(dt.timezone.utc).date()
+    # Current streak in WIB (UTC+7), allowing today to have 0 commits if yesterday had > 0
+    wib = dt.timezone(dt.timedelta(hours=7))
+    today_wib = dt.datetime.now(wib).date()
     day_map = {d: c for d, c in days_sorted}
-    cursor = today_utc
+    cursor = today_wib
     if day_map.get(cursor.isoformat(), 0) == 0:
         cursor = cursor - dt.timedelta(days=1)
 
@@ -158,10 +159,14 @@ def compute_streaks(days: list[tuple[str, int]]) -> dict:
 def fetch_contributions() -> dict:
     # Prefer official GraphQL API when GITHUB_TOKEN is present (GitHub Actions)
     if TOKEN:
+        wib = dt.timezone(dt.timedelta(hours=7))
+        now_wib = dt.datetime.now(wib)
+        to_iso = now_wib.replace(hour=23, minute=59, second=59, microsecond=0).isoformat()
+        from_iso = (now_wib - dt.timedelta(days=365)).replace(hour=0, minute=0, second=0, microsecond=0).isoformat()
         query = """
-        query($login: String!) {
+        query($login: String!, $from: DateTime!, $to: DateTime!) {
           user(login: $login) {
-            contributionsCollection {
+            contributionsCollection(from: $from, to: $to) {
               contributionCalendar {
                 totalContributions
                 weeks {
@@ -176,7 +181,7 @@ def fetch_contributions() -> dict:
         }
         """
         try:
-            res = http_graphql(query, {"login": USERNAME})
+            res = http_graphql(query, {"login": USERNAME, "from": from_iso, "to": to_iso})
             cal = res["data"]["user"]["contributionsCollection"]["contributionCalendar"]
             days = [
                 (d["date"], int(d["contributionCount"]))
