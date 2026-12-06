@@ -81,6 +81,31 @@
 
 <br />
 
+### 🚀 Live Latest Repositories (Auto-Synced)
+
+<!-- LIVE-REPOS:START -->
+| Repository | Primary Stack | Stars | Last Pushed | Description |
+| :--- | :--- | :---: | :---: | :--- |
+| **[`mcp-jier`](https://github.com/Boerhan06/mcp-jier)** | ![Multi-Stack](https://img.shields.io/badge/Multi--Stack-475569?style=flat-square) | ⭐ `0` | `2026-12-06` | Active repository — explore source code & commits. |
+| **[`iot-akhir-uas-ai`](https://github.com/Boerhan06/iot-akhir-uas-ai)** | ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-DA5B0B?style=flat-square) | ⭐ `0` | `2026-12-05` | Active repository — explore source code & commits. |
+| **[`sedut`](https://github.com/Boerhan06/sedut)** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ⭐ `0` | `2026-12-05` | Active repository — explore source code & commits. |
+| **[`iseng-jier`](https://github.com/Boerhan06/iseng-jier)** | ![CSS](https://img.shields.io/badge/CSS-563D7C?style=flat-square) | ⭐ `0` | `2026-12-04` | Active repository — explore source code & commits. |
+| **[`aisiyah`](https://github.com/Boerhan06/aisiyah)** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ⭐ `0` | `2026-12-04` | Active repository — explore source code & commits. |
+| **[`line-follower`](https://github.com/Boerhan06/line-follower)** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ⭐ `0` | `2026-12-03` | Active repository — explore source code & commits. |
+
+<sub>⚡ Auto-synced live from GitHub API • Last updated: **06 Dec 2026, 21:53 WIB**</sub>
+<!-- LIVE-REPOS:END -->
+
+<br />
+
+### 🚀 Live Latest Repositories (Auto-Synced)
+
+<!-- LIVE-REPOS:START -->
+_Syncing latest repositories from GitHub..._
+<!-- LIVE-REPOS:END -->
+
+<br />
+
 ### 🏆 Flagship Portfolio & Selected Repositories
 
 | Mission / Repo | Recognition & Focus | Tech Stack | Overview |
@@ -164,9 +189,18 @@ I love crafting clean, brand-forward websites for local coffee shops, creative s
   </picture>
 </div>
 
-## 📊 Survey Corps Telemetry — GitHub Analytics
+## 📊 Survey Corps Telemetry — Live GitHub Analytics
 
 <div align="center">
+
+<!-- Row 0: 100% Live Self-Hosted Streak, Repos, Stars & Languages Telemetry (Auto-Synced) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/live-stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/live-stats-light.svg" />
+  <img alt="Boerhan06 Live GitHub Streak and Telemetry" src="./assets/live-stats-light.svg" width="100%" />
+</picture>
+
+<br />
 
 <!-- Row 1: Full-Width Contribution Activity & Profile Summary -->
 <picture>

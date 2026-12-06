@@ -1,0 +1,46 @@
+name: Live Sync GitHub Repos & Streak
+
+on:
+  schedule:
+    # Auto-sync every 3 hours so new repos & latest streak appear automatically
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  sync-live:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live repos, streak & render telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/update_live.py
+
+      - name: Commit & push live updates if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/live-stats-light.svg assets/live-stats-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(live): sync latest repos and contribution streak"
+            git push
+          else
+            echo "No live changes detected."
+          fi
