@@ -26,7 +26,7 @@
   <rect x="330" y="27" width="96" height="22" rx="11" fill="#DCFCE7" stroke="#16A34A" stroke-width="1"/>
   <circle class="dot" cx="344" cy="38" r="3.8" fill="#166534"/>
   <text x="355" y="42" fill="#166534" font-size="10.5" font-weight="700" class="mont">LIVE SYNC</text>
-  <text x="1118" y="42" fill="#64748B" font-size="11.5" text-anchor="end" class="inter">Updated: 08 Dec 2026, 12:58 WIB</text>
+  <text x="1118" y="42" fill="#64748B" font-size="11.5" text-anchor="end" class="inter">Updated: 09 Dec 2026, 00:47 WIB</text>
 
   <line x1="42" y1="60" x2="1118" y2="60" stroke="#E2D9C8" stroke-width="1.2"/>
 
@@ -34,12 +34,12 @@
   <g transform="translate(152, 138)">
     <circle cx="0" cy="0" r="42" fill="none" stroke="#E5E7EB" stroke-width="7"/>
     <circle cx="0" cy="0" r="42" fill="none" stroke="#B45309" stroke-width="7"
-            stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="175.9"
+            stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="253.3"
             transform="rotate(-90)"/>
-    <text x="0" y="6" fill="#0F172A" font-size="26" font-weight="800" text-anchor="middle" class="mont">10</text>
+    <text x="0" y="6" fill="#0F172A" font-size="26" font-weight="800" text-anchor="middle" class="mont">0</text>
     <text x="0" y="22" fill="#64748B" font-size="9.5" font-weight="700" text-anchor="middle" class="mont">DAYS</text>
     <text x="0" y="64" fill="#1E3A8A" font-size="12.5" font-weight="700" text-anchor="middle" class="mont">CURRENT STREAK</text>
-    <text x="0" y="80" fill="#64748B" font-size="11" text-anchor="middle" class="inter">Nov 28 – Dec 07</text>
+    <text x="0" y="80" fill="#64748B" font-size="11" text-anchor="middle" class="inter">Start today!</text>
   </g>
 
   <!-- COLUMN 2: 2x2 LIVE METRIC TILES -->
@@ -61,7 +61,7 @@
 
     <!-- Stars & Followers -->
     <rect x="166" y="74" width="152" height="62" rx="12" fill="#FFFFFF" stroke="#E5DDD0" stroke-width="1.2"/>
-    <text x="182" y="100" fill="#B45309" font-size="20" font-weight="800" class="mont">⭐ 3  •  👥 15</text>
+    <text x="182" y="100" fill="#B45309" font-size="20" font-weight="800" class="mont">⭐ 3  •  👥 16</text>
     <text x="182" y="120" fill="#64748B" font-size="11" font-weight="600" class="inter">Stars &amp; Followers</text>
   </g>
 
