@@ -86,14 +86,14 @@
 <!-- LIVE-REPOS:START -->
 | Repository | Primary Stack | Stars | Last Pushed | Description |
 | :--- | :--- | :---: | :---: | :--- |
+| **[`iot-akhir-uas-ai`](https://github.com/Boerhan06/iot-akhir-uas-ai)** | ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-DA5B0B?style=flat-square) | ⭐ `0` | `2026-12-10` | Active repository — explore source code & commits. |
 | **[`cuci-piring`](https://github.com/Boerhan06/cuci-piring)** | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | ⭐ `0` | `2026-12-09` | Active repository — explore source code & commits. |
 | **[`script-sinsis`](https://github.com/Boerhan06/script-sinsis)** | ![Multi-Stack](https://img.shields.io/badge/Multi--Stack-475569?style=flat-square) | ⭐ `0` | `2026-12-09` | Active repository — explore source code & commits. |
 | **[`line-follower`](https://github.com/Boerhan06/line-follower)** | ![C++](https://img.shields.io/badge/C%2B%2B-F34B7D?style=flat-square) | ⭐ `1` | `2026-12-07` | Active repository — explore source code & commits. |
 | **[`mcp-jier`](https://github.com/Boerhan06/mcp-jier)** | ![Multi-Stack](https://img.shields.io/badge/Multi--Stack-475569?style=flat-square) | ⭐ `0` | `2026-12-06` | Active repository — explore source code & commits. |
-| **[`iot-akhir-uas-ai`](https://github.com/Boerhan06/iot-akhir-uas-ai)** | ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-DA5B0B?style=flat-square) | ⭐ `0` | `2026-12-05` | Active repository — explore source code & commits. |
 | **[`sedut`](https://github.com/Boerhan06/sedut)** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ⭐ `0` | `2026-12-05` | Active repository — explore source code & commits. |
 
-<sub>⚡ Auto-synced live from GitHub API • Last updated: **10 Dec 2026, 02:45 WIB**</sub>
+<sub>⚡ Auto-synced live from GitHub API • Last updated: **10 Dec 2026, 16:08 WIB**</sub>
 <!-- LIVE-REPOS:END -->
 
 <br />
