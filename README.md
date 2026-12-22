@@ -86,14 +86,14 @@
 <!-- LIVE-REPOS:START -->
 | Repository | Primary Stack | Stars | Last Pushed | Description |
 | :--- | :--- | :---: | :---: | :--- |
+| **[`SentimenID`](https://github.com/Boerhan06/SentimenID)** | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | ⭐ `0` | `2026-12-22` | Active repository — explore source code & commits. |
 | **[`VibraNet`](https://github.com/Boerhan06/VibraNet)** | ![C](https://img.shields.io/badge/C-475569?style=flat-square) | ⭐ `0` | `2026-12-21` | Active repository — explore source code & commits. |
 | **[`racik`](https://github.com/Boerhan06/racik)** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ⭐ `1` | `2026-12-21` | Active repository — explore source code & commits. |
 | **[`helpband`](https://github.com/Boerhan06/helpband)** | ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-DA5B0B?style=flat-square) | ⭐ `0` | `2026-12-20` | Active repository — explore source code & commits. |
 | **[`helpband-signal-match`](https://github.com/Boerhan06/helpband-signal-match)** | ![HTML](https://img.shields.io/badge/HTML-E34C26?style=flat-square) | ⭐ `0` | `2026-12-15` | Active repository — explore source code & commits. |
 | **[`rapih-euy`](https://github.com/Boerhan06/rapih-euy)** | ![Dart](https://img.shields.io/badge/Dart-00B4AB?style=flat-square) | ⭐ `0` | `2026-12-13` | Aesthetic File Organizer, Smart Disk Cleaner & Quarantine Vault for Windows built with... |
-| **[`line-follower`](https://github.com/Boerhan06/line-follower)** | ![C++](https://img.shields.io/badge/C%2B%2B-F34B7D?style=flat-square) | ⭐ `2` | `2026-12-12` | Active repository — explore source code & commits. |
 
-<sub>⚡ Auto-synced live from GitHub API • Last updated: **22 Dec 2026, 03:38 WIB**</sub>
+<sub>⚡ Auto-synced live from GitHub API • Last updated: **22 Dec 2026, 09:29 WIB**</sub>
 <!-- LIVE-REPOS:END -->
 
 <br />
