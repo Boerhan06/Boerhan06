@@ -86,14 +86,14 @@
 <!-- LIVE-REPOS:START -->
 | Repository | Primary Stack | Stars | Last Pushed | Description |
 | :--- | :--- | :---: | :---: | :--- |
+| **[`racik`](https://github.com/Boerhan06/racik)** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ⭐ `1` | `2026-12-30` | Active repository — explore source code & commits. |
 | **[`my-linuk`](https://github.com/Boerhan06/my-linuk)** | ![PowerShell](https://img.shields.io/badge/PowerShell-475569?style=flat-square) | ⭐ `0` | `2026-12-29` | Active repository — explore source code & commits. |
 | **[`rapih-euy`](https://github.com/Boerhan06/rapih-euy)** | ![Dart](https://img.shields.io/badge/Dart-00B4AB?style=flat-square) | ⭐ `1` | `2026-12-28` | Aesthetic File Organizer, Smart Disk Cleaner & Quarantine Vault for Windows built with... |
-| **[`racik`](https://github.com/Boerhan06/racik)** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ⭐ `1` | `2026-12-27` | Active repository — explore source code & commits. |
 | **[`portofolio-hann`](https://github.com/Boerhan06/portofolio-hann)** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ⭐ `0` | `2026-12-24` | Make a personal portfolio site |
 | **[`SentimenID`](https://github.com/Boerhan06/SentimenID)** | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | ⭐ `0` | `2026-12-22` | Active repository — explore source code & commits. |
 | **[`VibraNet`](https://github.com/Boerhan06/VibraNet)** | ![C](https://img.shields.io/badge/C-475569?style=flat-square) | ⭐ `0` | `2026-12-21` | Active repository — explore source code & commits. |
 
-<sub>⚡ Auto-synced live from GitHub API • Last updated: **30 Dec 2026, 20:26 WIB**</sub>
+<sub>⚡ Auto-synced live from GitHub API • Last updated: **31 Dec 2026, 03:58 WIB**</sub>
 <!-- LIVE-REPOS:END -->
 
 <br />
